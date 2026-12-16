@@ -1,0 +1,3 @@
+﻿pipeline_stage,input_rows,output_rows,status
+Silver Hourly -> Gold Hourly Alerts,679680,679680,PASS
+Silver Daily -> Gold Daily Recommendations,28320,28320,PASS

@@ -1,0 +1,1369 @@
+province,tourism_type,record_hour,mean_pm2_5,mean_uv_index,mean_temp_c,pct_bad_air_hours,pct_bad_weather_hours
+An Giang,Du lịch sinh thái,0,21.85,0.0,27.0,19.2,2.6
+An Giang,Du lịch sinh thái,1,22.05,0.0,26.7,19.3,2.6
+An Giang,Du lịch sinh thái,2,22.57,0.0,26.4,20.2,4.3
+An Giang,Du lịch sinh thái,3,23.27,0.0,26.2,21.9,3.7
+An Giang,Du lịch sinh thái,4,23.97,0.0,26.1,22.5,4.4
+An Giang,Du lịch sinh thái,5,24.77,0.0,26.0,22.8,4.0
+An Giang,Du lịch sinh thái,6,25.86,0.0,25.9,23.4,2.7
+An Giang,Du lịch sinh thái,7,23.61,0.36,26.9,22.5,3.0
+An Giang,Du lịch sinh thái,8,18.39,1.66,27.7,12.9,2.6
+An Giang,Du lịch sinh thái,9,15.51,3.52,28.6,4.2,4.7
+An Giang,Du lịch sinh thái,10,14.9,5.39,29.2,2.1,8.9
+An Giang,Du lịch sinh thái,11,14.75,6.9,29.8,1.7,10.5
+An Giang,Du lịch sinh thái,12,14.71,7.68,30.1,1.7,11.0
+An Giang,Du lịch sinh thái,13,14.71,7.56,30.5,1.6,12.2
+An Giang,Du lịch sinh thái,14,14.74,6.5,30.3,1.3,12.5
+An Giang,Du lịch sinh thái,15,14.72,5.01,30.1,1.4,13.6
+An Giang,Du lịch sinh thái,16,14.71,3.34,29.8,1.3,9.5
+An Giang,Du lịch sinh thái,17,15.07,1.66,29.2,2.1,6.3
+An Giang,Du lịch sinh thái,18,16.97,0.41,28.5,6.7,3.6
+An Giang,Du lịch sinh thái,19,20.37,0.01,28.3,17.0,2.1
+An Giang,Du lịch sinh thái,20,21.7,0.0,28.0,19.9,2.3
+An Giang,Du lịch sinh thái,21,22.17,0.0,27.8,19.6,2.6
+An Giang,Du lịch sinh thái,22,22.26,0.0,27.5,19.9,2.3
+An Giang,Du lịch sinh thái,23,22.12,0.0,27.3,19.6,1.6
+Cao Bằng,Du lịch văn hóa,0,24.61,0.0,21.1,21.2,1.4
+Cao Bằng,Du lịch sinh thái,0,24.03,0.0,19.8,16.9,2.6
+Cao Bằng,Du lịch sinh thái,1,23.71,0.0,19.9,16.6,3.7
+Cao Bằng,Du lịch văn hóa,1,24.11,0.0,21.2,21.2,2.6
+Cao Bằng,Du lịch sinh thái,2,23.37,0.0,19.6,17.2,3.2
+Cao Bằng,Du lịch văn hóa,2,23.36,0.0,20.9,18.6,2.3
+Cao Bằng,Du lịch sinh thái,3,23.14,0.0,19.3,16.3,3.4
+Cao Bằng,Du lịch văn hóa,3,22.53,0.0,20.7,16.9,2.6
+Cao Bằng,Du lịch sinh thái,4,22.98,0.0,19.1,17.2,4.6
+Cao Bằng,Du lịch văn hóa,4,21.91,0.0,20.5,16.9,3.2
+Cao Bằng,Du lịch văn hóa,5,21.37,0.0,20.3,16.3,2.9
+Cao Bằng,Du lịch sinh thái,5,22.95,0.0,19.0,17.2,4.6
+Cao Bằng,Du lịch sinh thái,6,23.23,0.04,19.0,17.5,3.2
+Cao Bằng,Du lịch văn hóa,6,21.33,0.03,20.3,16.9,2.3
+Cao Bằng,Du lịch sinh thái,7,20.86,0.46,20.1,17.5,2.9
+Cao Bằng,Du lịch văn hóa,7,19.0,0.37,21.3,12.9,3.2
+Cao Bằng,Du lịch sinh thái,8,18.9,1.45,21.3,12.0,2.0
+Cao Bằng,Du lịch văn hóa,8,17.92,1.28,22.2,11.5,3.2
+Cao Bằng,Du lịch văn hóa,9,16.56,2.6,23.4,9.5,4.9
+Cao Bằng,Du lịch sinh thái,9,17.5,2.79,22.6,10.3,4.9
+Cao Bằng,Du lịch sinh thái,10,16.99,4.06,23.9,10.0,7.4
+Cao Bằng,Du lịch văn hóa,10,15.93,4.01,24.6,8.3,4.6
+Cao Bằng,Du lịch sinh thái,11,16.96,5.09,24.9,10.0,8.9
+Cao Bằng,Du lịch văn hóa,11,15.77,5.18,25.6,7.7,7.2
+Cao Bằng,Du lịch văn hóa,12,15.7,5.77,26.4,8.9,9.5
+Cao Bằng,Du lịch sinh thái,12,17.07,5.64,25.6,10.3,14.0
+Cao Bằng,Du lịch văn hóa,13,15.61,5.65,27.0,8.0,12.0
+Cao Bằng,Du lịch sinh thái,13,17.22,5.62,26.1,10.0,14.3
+Cao Bằng,Du lịch văn hóa,14,15.8,4.93,26.9,8.6,12.0
+Cao Bằng,Du lịch sinh thái,14,17.41,5.04,26.0,9.7,11.7
+Cao Bằng,Du lịch sinh thái,15,17.68,3.86,25.9,9.2,12.9
+Cao Bằng,Du lịch văn hóa,15,16.08,3.76,26.8,8.6,11.2
+Cao Bằng,Du lịch văn hóa,16,16.61,2.42,26.3,9.7,9.5
+Cao Bằng,Du lịch sinh thái,16,18.11,2.51,25.3,9.5,10.0
+Cao Bằng,Du lịch sinh thái,17,18.93,1.24,24.1,10.0,3.7
+Cao Bằng,Du lịch văn hóa,17,17.55,1.28,25.2,12.0,5.2
+Cao Bằng,Du lịch sinh thái,18,20.27,0.34,22.6,12.0,1.1
+Cao Bằng,Du lịch văn hóa,18,19.03,0.37,23.7,13.8,2.3
+Cao Bằng,Du lịch văn hóa,19,22.84,0.02,23.2,17.5,2.0
+Cao Bằng,Du lịch sinh thái,19,23.82,0.02,21.8,17.5,0.6
+Cao Bằng,Du lịch văn hóa,20,23.77,0.0,22.5,19.2,2.0
+Cao Bằng,Du lịch sinh thái,20,24.31,0.0,21.1,17.8,2.6
+Cao Bằng,Du lịch sinh thái,21,24.48,0.0,20.7,17.8,1.4
+Cao Bằng,Du lịch văn hóa,21,24.24,0.0,22.0,20.3,2.6
+Cao Bằng,Du lịch văn hóa,22,24.66,0.0,21.6,20.1,2.9
+Cao Bằng,Du lịch sinh thái,22,24.52,0.0,20.4,16.9,1.1
+Cao Bằng,Du lịch sinh thái,23,24.4,0.0,20.1,16.9,2.0
+Cao Bằng,Du lịch văn hóa,23,24.89,0.0,21.3,21.5,1.7
+Cần Thơ,Du lịch văn hóa,0,33.32,0.0,25.6,39.0,1.1
+Cần Thơ,Du lịch đô thị,0,33.32,0.0,25.6,39.0,1.1
+Cần Thơ,Du lịch văn hóa,1,33.97,0.0,25.6,38.7,0.6
+Cần Thơ,Du lịch đô thị,1,33.97,0.0,25.6,38.7,0.6
+Cần Thơ,Du lịch văn hóa,2,35.22,0.0,25.3,40.1,0.9
+Cần Thơ,Du lịch đô thị,2,35.22,0.0,25.3,40.1,0.9
+Cần Thơ,Du lịch văn hóa,3,36.67,0.0,25.1,40.4,1.1
+Cần Thơ,Du lịch đô thị,3,36.67,0.0,25.1,40.4,1.1
+Cần Thơ,Du lịch đô thị,4,38.28,0.0,25.0,42.1,1.7
+Cần Thơ,Du lịch văn hóa,4,38.28,0.0,25.0,42.1,1.7
+Cần Thơ,Du lịch văn hóa,5,40.32,0.0,24.8,45.3,1.7
+Cần Thơ,Du lịch đô thị,5,40.32,0.0,24.8,45.3,1.7
+Cần Thơ,Du lịch đô thị,6,43.05,0.01,24.8,48.1,1.4
+Cần Thơ,Du lịch văn hóa,6,43.05,0.0,24.8,48.1,1.4
+Cần Thơ,Du lịch đô thị,7,37.8,0.44,26.1,42.7,0.9
+Cần Thơ,Du lịch văn hóa,7,37.8,0.43,26.1,42.7,0.9
+Cần Thơ,Du lịch văn hóa,8,27.18,1.82,27.4,26.6,0.9
+Cần Thơ,Du lịch đô thị,8,27.18,1.83,27.4,26.6,0.9
+Cần Thơ,Du lịch văn hóa,9,20.81,3.73,28.6,6.3,3.4
+Cần Thơ,Du lịch đô thị,9,20.81,3.76,28.6,6.3,3.4
+Cần Thơ,Du lịch đô thị,10,19.4,5.65,29.6,2.9,9.2
+Cần Thơ,Du lịch văn hóa,10,19.4,5.63,29.6,2.9,9.2
+Cần Thơ,Du lịch văn hóa,11,18.71,7.02,30.3,2.3,15.8
+Cần Thơ,Du lịch đô thị,11,18.71,7.02,30.3,2.3,15.8
+Cần Thơ,Du lịch văn hóa,12,18.3,7.48,30.6,2.0,20.1
+Cần Thơ,Du lịch đô thị,12,18.3,7.43,30.6,2.0,20.1
+Cần Thơ,Du lịch đô thị,13,18.15,6.87,30.8,2.6,21.8
+Cần Thơ,Du lịch văn hóa,13,18.15,6.98,30.8,2.6,21.8
+Cần Thơ,Du lịch văn hóa,14,18.14,5.6,30.6,3.2,19.5
+Cần Thơ,Du lịch đô thị,14,18.14,5.55,30.6,3.2,19.5
+Cần Thơ,Du lịch văn hóa,15,18.15,4.25,30.2,4.0,19.8
+Cần Thơ,Du lịch đô thị,15,18.15,4.25,30.2,4.0,19.8
+Cần Thơ,Du lịch văn hóa,16,18.31,2.85,29.7,3.4,14.9
+Cần Thơ,Du lịch đô thị,16,18.31,2.81,29.7,3.4,14.9
+Cần Thơ,Du lịch văn hóa,17,19.68,1.4,29.0,5.4,5.2
+Cần Thơ,Du lịch đô thị,17,19.68,1.38,29.0,5.4,5.2
+Cần Thơ,Du lịch văn hóa,18,24.04,0.31,27.9,15.8,1.7
+Cần Thơ,Du lịch đô thị,18,24.04,0.31,27.9,15.8,1.7
+Cần Thơ,Du lịch đô thị,19,29.72,0.0,27.4,28.7,0.6
+Cần Thơ,Du lịch văn hóa,19,29.72,0.0,27.4,28.7,0.6
+Cần Thơ,Du lịch văn hóa,20,31.58,0.0,26.9,32.4,0.9
+Cần Thơ,Du lịch đô thị,20,31.58,0.0,26.9,32.4,0.9
+Cần Thơ,Du lịch văn hóa,21,32.4,0.0,26.5,32.7,0.9
+Cần Thơ,Du lịch đô thị,21,32.4,0.0,26.5,32.7,0.9
+Cần Thơ,Du lịch văn hóa,22,32.97,0.0,26.1,34.7,0.0
+Cần Thơ,Du lịch đô thị,22,32.97,0.0,26.1,34.7,0.0
+Cần Thơ,Du lịch văn hóa,23,33.29,0.0,25.9,37.2,0.6
+Cần Thơ,Du lịch đô thị,23,33.29,0.0,25.9,37.2,0.6
+Gia Lai,Du lịch sinh thái,0,12.3,0.0,20.8,5.4,5.4
+Gia Lai,Du lịch văn hóa,0,8.59,0.0,24.4,0.0,10.0
+Gia Lai,Du lịch văn hóa,1,8.24,0.0,24.5,0.0,10.0
+Gia Lai,Du lịch sinh thái,1,11.81,0.0,20.7,5.1,5.7
+Gia Lai,Du lịch sinh thái,2,11.45,0.0,20.4,5.1,7.5
+Gia Lai,Du lịch văn hóa,2,8.03,0.0,24.3,0.0,5.0
+Gia Lai,Du lịch sinh thái,3,11.17,0.0,20.2,4.4,8.0
+Gia Lai,Du lịch văn hóa,3,7.82,0.0,24.1,0.0,15.0
+Gia Lai,Du lịch sinh thái,4,10.91,0.0,20.1,4.4,5.7
+Gia Lai,Du lịch văn hóa,4,7.63,0.0,24.0,0.0,10.0
+Gia Lai,Du lịch sinh thái,5,10.74,0.0,20.0,4.1,6.9
+Gia Lai,Du lịch văn hóa,5,7.72,0.0,23.9,0.0,10.0
+Gia Lai,Du lịch văn hóa,6,7.9,0.0,23.9,0.0,10.0
+Gia Lai,Du lịch sinh thái,6,10.94,0.02,20.0,4.1,8.5
+Gia Lai,Du lịch sinh thái,7,10.63,0.51,21.4,5.7,9.5
+Gia Lai,Du lịch văn hóa,7,6.4,0.34,24.8,0.0,15.0
+Gia Lai,Du lịch sinh thái,8,9.36,1.82,22.9,2.8,11.6
+Gia Lai,Du lịch văn hóa,8,6.41,1.53,26.0,0.0,10.0
+Gia Lai,Du lịch sinh thái,9,8.63,3.53,24.5,2.8,18.5
+Gia Lai,Du lịch văn hóa,9,6.59,3.06,27.3,0.0,10.0
+Gia Lai,Du lịch sinh thái,10,8.39,5.29,25.7,2.6,24.9
+Gia Lai,Du lịch văn hóa,10,6.9,4.63,27.9,0.0,10.0
+Gia Lai,Du lịch sinh thái,11,8.37,6.6,26.6,2.6,27.2
+Gia Lai,Du lịch văn hóa,11,7.42,5.72,28.5,0.0,10.0
+Gia Lai,Du lịch sinh thái,12,8.46,7.18,27.1,2.8,28.0
+Gia Lai,Du lịch văn hóa,12,7.98,6.07,28.5,0.0,15.0
+Gia Lai,Du lịch sinh thái,13,8.53,6.98,27.3,2.3,28.8
+Gia Lai,Du lịch văn hóa,13,8.33,5.95,28.6,0.0,10.0
+Gia Lai,Du lịch văn hóa,14,8.65,4.94,28.4,0.0,15.0
+Gia Lai,Du lịch sinh thái,14,8.69,5.82,27.1,2.6,23.7
+Gia Lai,Du lịch sinh thái,15,8.81,4.31,26.7,2.3,21.9
+Gia Lai,Du lịch văn hóa,15,8.66,3.51,28.0,0.0,10.0
+Gia Lai,Du lịch sinh thái,16,9.0,2.68,25.9,2.1,18.5
+Gia Lai,Du lịch văn hóa,16,8.5,1.84,27.4,0.0,5.0
+Gia Lai,Du lịch sinh thái,17,9.47,1.18,24.8,2.1,16.2
+Gia Lai,Du lịch văn hóa,17,8.29,0.51,26.6,0.0,5.0
+Gia Lai,Du lịch sinh thái,18,10.55,0.21,23.5,3.3,8.0
+Gia Lai,Du lịch văn hóa,18,8.38,0.0,25.9,0.0,5.0
+Gia Lai,Du lịch văn hóa,19,8.6,0.0,25.8,0.0,5.0
+Gia Lai,Du lịch sinh thái,19,12.39,0.0,22.8,3.6,6.4
+Gia Lai,Du lịch sinh thái,20,12.78,0.0,22.1,4.6,6.2
+Gia Lai,Du lịch văn hóa,20,8.75,0.0,25.5,0.0,10.0
+Gia Lai,Du lịch sinh thái,21,12.96,0.0,21.7,5.4,6.2
+Gia Lai,Du lịch văn hóa,21,8.99,0.0,25.2,0.0,10.0
+Gia Lai,Du lịch văn hóa,22,9.09,0.0,24.9,0.0,15.0
+Gia Lai,Du lịch sinh thái,22,13.06,0.0,21.3,5.4,6.2
+Gia Lai,Du lịch văn hóa,23,9.06,0.0,24.6,0.0,5.0
+Gia Lai,Du lịch sinh thái,23,12.85,0.0,21.0,5.4,5.4
+Hà Nội,Du lịch đô thị,0,56.48,0.0,23.8,67.3,5.6
+Hà Nội,Du lịch văn hóa,0,57.83,0.0,23.8,68.9,5.6
+Hà Nội,Du lịch núi,0,52.44,0.0,20.1,67.0,5.2
+Hà Nội,Du lịch đô thị,1,55.86,0.0,23.9,64.8,7.0
+Hà Nội,Du lịch văn hóa,1,57.3,0.0,23.9,66.9,7.0
+Hà Nội,Du lịch núi,1,52.7,0.0,20.0,67.6,5.2
+Hà Nội,Du lịch văn hóa,2,56.46,0.0,23.6,66.9,5.6
+Hà Nội,Du lịch đô thị,2,54.89,0.0,23.6,65.6,5.7
+Hà Nội,Du lịch núi,2,52.8,0.0,19.7,66.2,5.4
+Hà Nội,Du lịch đô thị,3,54.07,0.0,23.4,64.8,6.3
+Hà Nội,Du lịch văn hóa,3,55.77,0.0,23.4,66.1,6.3
+Hà Nội,Du lịch núi,3,53.08,0.0,19.4,64.8,4.6
+Hà Nội,Du lịch văn hóa,4,54.96,0.0,23.2,65.9,5.7
+Hà Nội,Du lịch đô thị,4,53.06,0.0,23.2,64.2,5.9
+Hà Nội,Du lịch núi,4,53.13,0.0,19.2,66.2,6.0
+Hà Nội,Du lịch văn hóa,5,54.43,0.0,23.0,65.7,3.8
+Hà Nội,Du lịch đô thị,5,52.27,0.0,23.0,63.6,4.2
+Hà Nội,Du lịch núi,5,52.84,0.0,19.1,66.2,4.0
+Hà Nội,Du lịch văn hóa,6,54.82,0.03,23.0,67.9,4.5
+Hà Nội,Du lịch đô thị,6,52.4,0.03,22.9,65.9,4.6
+Hà Nội,Du lịch núi,6,52.89,0.02,19.0,66.2,4.3
+Hà Nội,Du lịch đô thị,7,49.41,0.4,23.7,62.2,4.0
+Hà Nội,Du lịch văn hóa,7,51.77,0.4,23.7,64.4,4.0
+Hà Nội,Du lịch núi,7,49.89,0.37,19.9,61.3,4.0
+Hà Nội,Du lịch đô thị,8,43.98,1.37,24.7,53.0,2.7
+Hà Nội,Du lịch văn hóa,8,45.97,1.37,24.7,56.4,2.5
+Hà Nội,Du lịch núi,8,44.24,1.31,20.8,55.6,2.9
+Hà Nội,Du lịch đô thị,9,37.61,2.72,25.7,43.6,3.0
+Hà Nội,Du lịch văn hóa,9,39.17,2.73,25.8,46.5,2.7
+Hà Nội,Du lịch núi,9,37.5,2.63,21.9,45.3,5.7
+Hà Nội,Du lịch đô thị,10,33.97,4.06,26.8,36.7,4.9
+Hà Nội,Du lịch núi,10,33.09,4.02,23.0,33.8,8.3
+Hà Nội,Du lịch văn hóa,10,35.14,4.06,26.8,39.1,4.4
+Hà Nội,Du lịch văn hóa,11,33.68,5.14,27.6,36.2,4.7
+Hà Nội,Du lịch núi,11,30.57,5.11,24.0,30.7,8.3
+Hà Nội,Du lịch đô thị,11,32.84,5.14,27.6,34.7,5.2
+Hà Nội,Du lịch đô thị,12,32.89,5.73,28.2,35.2,5.0
+Hà Nội,Du lịch văn hóa,12,33.5,5.73,28.3,36.1,4.7
+Hà Nội,Du lịch núi,12,29.32,5.7,24.8,28.4,8.3
+Hà Nội,Du lịch đô thị,13,33.31,5.62,28.3,35.8,7.3
+Hà Nội,Du lịch núi,13,28.93,5.73,25.0,29.5,7.7
+Hà Nội,Du lịch văn hóa,13,33.71,5.61,28.3,36.6,7.0
+Hà Nội,Du lịch núi,14,28.69,5.19,25.2,29.5,7.2
+Hà Nội,Du lịch đô thị,14,33.62,4.98,28.5,38.4,6.7
+Hà Nội,Du lịch văn hóa,14,33.95,4.96,28.5,38.8,6.8
+Hà Nội,Du lịch núi,15,29.02,4.16,25.1,30.1,10.9
+Hà Nội,Du lịch đô thị,15,33.78,3.82,28.5,38.1,4.3
+Hà Nội,Du lịch văn hóa,15,34.05,3.82,28.6,38.8,4.2
+Hà Nội,Du lịch đô thị,16,34.18,2.59,28.2,39.8,6.3
+Hà Nội,Du lịch văn hóa,16,34.45,2.58,28.2,40.4,5.8
+Hà Nội,Du lịch núi,16,29.53,2.69,24.8,29.8,8.9
+Hà Nội,Du lịch văn hóa,17,37.95,1.31,27.5,48.3,5.6
+Hà Nội,Du lịch đô thị,17,37.7,1.31,27.4,47.6,5.9
+Hà Nội,Du lịch núi,17,31.51,1.32,24.0,33.2,8.9
+Hà Nội,Du lịch văn hóa,18,46.13,0.36,26.4,65.7,4.0
+Hà Nội,Du lịch đô thị,18,45.98,0.36,26.4,66.2,4.0
+Hà Nội,Du lịch núi,18,36.25,0.36,22.8,41.8,7.2
+Hà Nội,Du lịch núi,19,43.49,0.02,22.2,55.0,8.0
+Hà Nội,Du lịch văn hóa,19,54.37,0.02,25.9,71.8,3.3
+Hà Nội,Du lịch đô thị,19,54.31,0.02,25.9,71.1,3.6
+Hà Nội,Du lịch văn hóa,20,57.63,0.0,25.3,71.7,2.5
+Hà Nội,Du lịch đô thị,20,57.37,0.0,25.2,70.2,2.4
+Hà Nội,Du lịch núi,20,47.38,0.0,21.6,63.0,6.0
+Hà Nội,Du lịch đô thị,21,57.84,0.0,24.8,68.8,2.9
+Hà Nội,Du lịch núi,21,49.52,0.0,21.2,63.9,6.3
+Hà Nội,Du lịch văn hóa,21,58.41,0.0,24.8,70.5,2.7
+Hà Nội,Du lịch văn hóa,22,58.94,0.0,24.5,70.6,3.2
+Hà Nội,Du lịch đô thị,22,58.01,0.0,24.4,69.1,3.2
+Hà Nội,Du lịch núi,22,51.14,0.0,20.8,67.9,6.9
+Hà Nội,Du lịch đô thị,23,57.65,0.0,24.1,69.1,3.9
+Hà Nội,Du lịch văn hóa,23,58.86,0.0,24.1,70.7,3.8
+Hà Nội,Du lịch núi,23,52.16,0.0,20.4,68.2,6.3
+Hải Phòng,Du lịch sinh thái,0,28.81,0.0,24.3,27.2,15.8
+Hải Phòng,Du lịch văn hóa,0,28.81,0.0,23.9,27.2,2.3
+Hải Phòng,Du lịch văn hóa,1,29.58,0.0,24.0,28.7,3.4
+Hải Phòng,Du lịch sinh thái,1,29.58,0.0,24.2,28.7,17.3
+Hải Phòng,Du lịch văn hóa,2,30.27,0.0,23.6,30.1,4.6
+Hải Phòng,Du lịch sinh thái,2,30.27,0.0,23.9,30.1,15.5
+Hải Phòng,Du lịch văn hóa,3,30.73,0.0,23.4,29.8,5.2
+Hải Phòng,Du lịch sinh thái,3,30.73,0.0,23.8,29.8,15.5
+Hải Phòng,Du lịch sinh thái,4,30.91,0.0,23.6,30.7,16.2
+Hải Phòng,Du lịch văn hóa,4,30.91,0.0,23.3,30.7,4.9
+Hải Phòng,Du lịch sinh thái,5,30.91,0.0,23.5,30.7,15.3
+Hải Phòng,Du lịch văn hóa,5,30.91,0.0,23.1,30.7,4.9
+Hải Phòng,Du lịch sinh thái,6,31.28,0.03,23.5,30.9,14.5
+Hải Phòng,Du lịch văn hóa,6,31.28,0.03,23.1,30.9,4.9
+Hải Phòng,Du lịch văn hóa,7,27.17,0.47,24.2,24.1,4.3
+Hải Phòng,Du lịch sinh thái,7,27.17,0.48,24.2,24.1,14.6
+Hải Phòng,Du lịch văn hóa,8,23.93,1.56,25.4,18.1,3.2
+Hải Phòng,Du lịch sinh thái,8,23.93,1.6,24.9,18.1,15.6
+Hải Phòng,Du lịch sinh thái,9,21.41,3.06,25.6,11.7,18.1
+Hải Phòng,Du lịch văn hóa,9,21.41,2.96,26.6,11.7,3.7
+Hải Phòng,Du lịch sinh thái,10,20.59,4.55,26.2,9.2,20.1
+Hải Phòng,Du lịch văn hóa,10,20.59,4.34,27.5,9.2,6.3
+Hải Phòng,Du lịch văn hóa,11,20.52,5.37,28.1,9.7,8.6
+Hải Phòng,Du lịch sinh thái,11,20.52,5.73,26.5,9.7,25.2
+Hải Phòng,Du lịch văn hóa,12,20.77,5.85,28.5,10.6,7.4
+Hải Phòng,Du lịch sinh thái,12,20.77,6.36,26.8,10.6,26.5
+Hải Phòng,Du lịch văn hóa,13,20.95,5.68,28.5,11.5,7.7
+Hải Phòng,Du lịch sinh thái,13,20.95,6.39,26.8,11.5,27.8
+Hải Phòng,Du lịch văn hóa,14,21.2,5.02,28.4,12.3,6.3
+Hải Phòng,Du lịch sinh thái,14,21.2,5.59,26.7,12.3,21.9
+Hải Phòng,Du lịch sinh thái,15,21.1,4.37,26.5,12.0,20.2
+Hải Phòng,Du lịch văn hóa,15,21.1,3.98,28.1,12.0,6.0
+Hải Phòng,Du lịch sinh thái,16,20.73,2.85,26.1,9.7,17.2
+Hải Phòng,Du lịch văn hóa,16,20.73,2.67,27.6,9.7,4.0
+Hải Phòng,Du lịch văn hóa,17,20.75,1.32,26.7,10.0,3.4
+Hải Phòng,Du lịch sinh thái,17,20.75,1.37,25.6,10.0,13.3
+Hải Phòng,Du lịch sinh thái,18,22.21,0.34,25.0,12.6,9.5
+Hải Phòng,Du lịch văn hóa,18,22.21,0.35,25.6,12.6,1.7
+Hải Phòng,Du lịch văn hóa,19,24.88,0.02,25.4,19.2,1.4
+Hải Phòng,Du lịch sinh thái,19,24.88,0.01,25.0,19.2,8.3
+Hải Phòng,Du lịch sinh thái,20,26.15,0.0,24.9,20.6,7.6
+Hải Phòng,Du lịch văn hóa,20,26.15,0.0,24.9,20.6,0.9
+Hải Phòng,Du lịch sinh thái,21,26.99,0.0,24.8,21.8,9.7
+Hải Phòng,Du lịch văn hóa,21,26.99,0.0,24.7,21.8,1.7
+Hải Phòng,Du lịch sinh thái,22,27.9,0.0,24.6,24.1,10.3
+Hải Phòng,Du lịch văn hóa,22,27.9,0.0,24.4,24.1,0.9
+Hải Phòng,Du lịch văn hóa,23,28.58,0.0,24.2,25.5,2.0
+Hải Phòng,Du lịch sinh thái,23,28.58,0.0,24.5,25.5,13.0
+Huế,Du lịch văn hóa,0,22.94,0.0,24.4,12.9,2.5
+Huế,Du lịch núi,0,20.25,0.0,15.6,5.0,10.0
+Huế,Du lịch văn hóa,1,22.3,0.0,24.3,12.3,1.5
+Huế,Du lịch núi,1,19.01,0.0,15.8,5.0,5.0
+Huế,Du lịch núi,2,17.97,0.0,15.4,10.0,10.0
+Huế,Du lịch văn hóa,2,21.52,0.0,24.0,10.9,2.4
+Huế,Du lịch núi,3,17.49,0.0,15.3,10.0,10.0
+Huế,Du lịch văn hóa,3,20.88,0.0,23.8,9.5,2.5
+Huế,Du lịch văn hóa,4,20.33,0.0,23.6,9.2,2.8
+Huế,Du lịch núi,4,17.37,0.0,15.1,10.0,10.0
+Huế,Du lịch núi,5,17.65,0.0,15.0,10.0,10.0
+Huế,Du lịch văn hóa,5,19.93,0.0,23.4,8.9,3.3
+Huế,Du lịch văn hóa,6,20.26,0.03,23.4,10.0,3.7
+Huế,Du lịch núi,6,18.4,0.0,14.9,10.0,5.0
+Huế,Du lịch núi,7,17.01,0.2,16.1,0.0,0.0
+Huế,Du lịch văn hóa,7,19.54,0.52,24.8,10.3,4.7
+Huế,Du lịch văn hóa,8,18.42,1.78,26.6,7.7,3.1
+Huế,Du lịch núi,8,15.55,1.09,17.6,5.0,5.0
+Huế,Du lịch núi,9,13.3,2.34,18.8,0.0,5.0
+Huế,Du lịch văn hóa,9,16.81,3.38,28.2,7.4,2.7
+Huế,Du lịch núi,10,12.4,3.67,20.1,0.0,5.0
+Huế,Du lịch văn hóa,10,15.44,4.98,29.5,6.3,2.6
+Huế,Du lịch núi,11,12.1,4.53,20.8,0.0,5.0
+Huế,Du lịch văn hóa,11,14.77,6.15,30.4,6.3,4.7
+Huế,Du lịch núi,12,11.89,4.73,21.0,0.0,5.0
+Huế,Du lịch văn hóa,12,14.73,6.7,30.6,6.0,10.5
+Huế,Du lịch văn hóa,13,15.09,6.4,30.2,5.4,15.0
+Huế,Du lịch núi,13,12.36,4.44,20.5,0.0,10.0
+Huế,Du lịch núi,14,12.82,3.85,20.2,0.0,5.0
+Huế,Du lịch văn hóa,14,15.69,5.37,29.9,5.4,16.5
+Huế,Du lịch núi,15,13.18,2.78,19.8,0.0,5.0
+Huế,Du lịch văn hóa,15,16.19,4.09,29.4,6.0,14.8
+Huế,Du lịch văn hóa,16,16.53,2.61,28.7,5.7,10.8
+Huế,Du lịch núi,16,13.65,1.61,19.3,0.0,5.0
+Huế,Du lịch văn hóa,17,16.93,1.17,27.8,5.7,6.1
+Huế,Du lịch núi,17,14.2,0.45,18.0,0.0,5.0
+Huế,Du lịch văn hóa,18,18.31,0.25,26.7,6.3,3.7
+Huế,Du lịch núi,18,16.64,0.0,16.9,0.0,5.0
+Huế,Du lịch văn hóa,19,20.59,0.0,26.2,8.3,2.4
+Huế,Du lịch núi,19,16.37,0.0,16.7,0.0,10.0
+Huế,Du lịch văn hóa,20,21.81,0.0,25.8,9.2,2.4
+Huế,Du lịch núi,20,18.51,0.0,16.3,0.0,5.0
+Huế,Du lịch núi,21,20.04,0.0,16.1,5.0,5.0
+Huế,Du lịch văn hóa,21,22.5,0.0,25.5,11.2,2.5
+Huế,Du lịch văn hóa,22,23.17,0.0,25.1,13.2,3.4
+Huế,Du lịch núi,22,21.44,0.0,16.0,10.0,10.0
+Huế,Du lịch văn hóa,23,23.4,0.0,24.7,13.2,3.1
+Huế,Du lịch núi,23,21.8,0.0,15.9,5.0,10.0
+Khánh Hòa,Du lịch văn hóa,0,8.64,0.0,25.2,0.0,10.0
+Khánh Hòa,Du lịch sinh thái,0,9.79,0.0,25.2,0.0,15.0
+Khánh Hòa,Du lịch văn hóa,1,8.23,0.0,25.2,0.0,7.5
+Khánh Hòa,Du lịch sinh thái,1,9.29,0.0,25.1,0.0,10.0
+Khánh Hòa,Du lịch sinh thái,2,8.82,0.0,24.9,0.0,15.0
+Khánh Hòa,Du lịch văn hóa,2,7.74,0.0,25.0,0.0,7.5
+Khánh Hòa,Du lịch văn hóa,3,7.35,0.0,24.8,0.0,12.5
+Khánh Hòa,Du lịch sinh thái,3,8.29,0.0,24.8,0.0,15.0
+Khánh Hòa,Du lịch sinh thái,4,7.97,0.0,24.7,0.0,20.0
+Khánh Hòa,Du lịch văn hóa,4,7.11,0.0,24.7,0.0,12.5
+Khánh Hòa,Du lịch văn hóa,5,6.94,0.0,24.5,0.0,10.0
+Khánh Hòa,Du lịch sinh thái,5,7.73,0.0,24.6,0.0,15.0
+Khánh Hòa,Du lịch văn hóa,6,7.0,0.0,24.5,0.0,10.0
+Khánh Hòa,Du lịch sinh thái,6,7.73,0.0,24.6,0.0,10.0
+Khánh Hòa,Du lịch văn hóa,7,6.03,0.44,25.7,0.0,5.0
+Khánh Hòa,Du lịch sinh thái,7,6.67,0.43,25.5,0.0,5.0
+Khánh Hòa,Du lịch văn hóa,8,5.65,1.8,26.9,0.0,12.5
+Khánh Hòa,Du lịch sinh thái,8,6.11,1.71,26.5,0.0,15.0
+Khánh Hòa,Du lịch sinh thái,9,5.91,3.37,27.5,0.0,5.0
+Khánh Hòa,Du lịch văn hóa,9,5.56,3.51,27.9,0.0,7.5
+Khánh Hòa,Du lịch văn hóa,10,5.67,5.19,28.7,0.0,7.5
+Khánh Hòa,Du lịch sinh thái,10,6.07,4.98,28.1,0.0,10.0
+Khánh Hòa,Du lịch sinh thái,11,6.39,6.0,28.3,0.0,15.0
+Khánh Hòa,Du lịch văn hóa,11,5.91,6.37,29.1,0.0,10.0
+Khánh Hòa,Du lịch văn hóa,12,6.21,6.87,29.3,0.0,12.5
+Khánh Hòa,Du lịch sinh thái,12,6.79,6.53,28.3,0.0,20.0
+Khánh Hòa,Du lịch sinh thái,13,7.28,6.41,28.6,0.0,20.0
+Khánh Hòa,Du lịch văn hóa,13,6.59,6.62,29.4,0.0,12.5
+Khánh Hòa,Du lịch văn hóa,14,6.85,5.48,29.0,0.0,17.5
+Khánh Hòa,Du lịch sinh thái,14,7.64,5.31,28.2,0.0,30.0
+Khánh Hòa,Du lịch văn hóa,15,7.01,3.89,28.6,0.0,12.5
+Khánh Hòa,Du lịch sinh thái,15,7.79,3.76,28.0,0.0,25.0
+Khánh Hòa,Du lịch văn hóa,16,7.07,2.09,28.0,0.0,10.0
+Khánh Hòa,Du lịch sinh thái,16,7.83,2.01,27.6,0.0,20.0
+Khánh Hòa,Du lịch văn hóa,17,7.23,0.61,27.3,0.0,5.0
+Khánh Hòa,Du lịch sinh thái,17,7.99,0.58,27.0,0.0,10.0
+Khánh Hòa,Du lịch văn hóa,18,7.8,0.0,26.6,0.0,5.0
+Khánh Hòa,Du lịch sinh thái,18,8.84,0.0,26.4,0.0,10.0
+Khánh Hòa,Du lịch sinh thái,19,10.06,0.0,26.4,0.0,15.0
+Khánh Hòa,Du lịch văn hóa,19,8.92,0.0,26.5,0.0,7.5
+Khánh Hòa,Du lịch văn hóa,20,9.16,0.0,26.1,0.0,7.5
+Khánh Hòa,Du lịch sinh thái,20,10.43,0.0,26.1,0.0,10.0
+Khánh Hòa,Du lịch sinh thái,21,10.69,0.0,25.7,0.0,10.0
+Khánh Hòa,Du lịch văn hóa,21,9.33,0.0,25.8,0.0,10.0
+Khánh Hòa,Du lịch văn hóa,22,9.47,0.0,25.6,0.0,5.0
+Khánh Hòa,Du lịch sinh thái,22,10.99,0.0,25.5,0.0,5.0
+Khánh Hòa,Du lịch sinh thái,23,10.54,0.0,25.3,0.0,10.0
+Khánh Hòa,Du lịch văn hóa,23,9.2,0.0,25.4,0.0,10.0
+Lào Cai,Du lịch núi,0,21.83,0.0,18.9,19.2,1.4
+Lào Cai,Du lịch núi,1,21.24,0.0,18.9,19.2,2.9
+Lào Cai,Du lịch núi,2,20.61,0.0,18.5,18.3,2.9
+Lào Cai,Du lịch núi,3,19.98,0.0,18.3,18.6,1.7
+Lào Cai,Du lịch núi,4,19.36,0.0,18.1,18.9,2.6
+Lào Cai,Du lịch núi,5,18.85,0.0,18.0,17.8,3.4
+Lào Cai,Du lịch núi,6,18.42,0.01,17.9,17.8,3.7
+Lào Cai,Du lịch núi,7,17.0,0.31,19.0,13.8,5.2
+Lào Cai,Du lịch núi,8,16.58,1.27,20.4,13.2,4.0
+Lào Cai,Du lịch núi,9,15.54,2.69,21.8,11.2,3.4
+Lào Cai,Du lịch núi,10,14.56,4.22,22.9,9.7,7.2
+Lào Cai,Du lịch núi,11,13.95,5.38,23.6,9.5,13.8
+Lào Cai,Du lịch núi,12,13.52,5.99,24.1,8.0,16.0
+Lào Cai,Du lịch núi,13,13.29,5.92,24.5,8.6,20.6
+Lào Cai,Du lịch núi,14,13.24,5.27,24.3,8.0,17.8
+Lào Cai,Du lịch núi,15,13.3,4.14,24.3,7.4,14.0
+Lào Cai,Du lịch núi,16,13.46,2.77,23.9,7.4,12.3
+Lào Cai,Du lịch núi,17,13.98,1.44,22.9,6.9,8.3
+Lào Cai,Du lịch núi,18,15.13,0.45,21.4,8.9,3.4
+Lào Cai,Du lịch núi,19,20.47,0.03,20.7,14.9,1.7
+Lào Cai,Du lịch núi,20,21.33,0.0,20.1,16.0,2.9
+Lào Cai,Du lịch núi,21,21.69,0.0,19.7,16.0,2.9
+Lào Cai,Du lịch núi,22,22.0,0.0,19.4,18.6,2.3
+Lào Cai,Du lịch núi,23,22.07,0.0,19.1,18.9,1.7
+Lâm Đồng,Du lịch sinh thái,0,8.23,0.0,26.7,0.0,0.0
+Lâm Đồng,Du lịch sinh thái,1,8.05,0.0,26.5,0.0,0.0
+Lâm Đồng,Du lịch sinh thái,2,7.78,0.0,26.1,0.0,2.5
+Lâm Đồng,Du lịch sinh thái,3,7.58,0.0,25.8,0.0,2.5
+Lâm Đồng,Du lịch sinh thái,4,7.37,0.0,25.6,0.0,0.0
+Lâm Đồng,Du lịch sinh thái,5,7.31,0.0,25.4,0.0,2.5
+Lâm Đồng,Du lịch sinh thái,6,7.42,0.0,25.3,0.0,2.5
+Lâm Đồng,Du lịch sinh thái,7,6.59,0.45,27.2,0.0,2.5
+Lâm Đồng,Du lịch sinh thái,8,6.6,1.94,28.6,0.0,10.0
+Lâm Đồng,Du lịch sinh thái,9,6.74,3.88,29.9,0.0,17.5
+Lâm Đồng,Du lịch sinh thái,10,7.12,5.68,30.7,0.0,37.5
+Lâm Đồng,Du lịch sinh thái,11,7.61,6.95,31.0,0.0,57.5
+Lâm Đồng,Du lịch sinh thái,12,8.16,7.48,31.1,0.0,67.5
+Lâm Đồng,Du lịch sinh thái,13,8.43,7.21,31.3,0.0,67.5
+Lâm Đồng,Du lịch sinh thái,14,8.63,6.05,30.8,0.0,70.0
+Lâm Đồng,Du lịch sinh thái,15,8.74,4.34,30.3,0.0,72.5
+Lâm Đồng,Du lịch sinh thái,16,8.64,2.42,29.5,0.0,70.0
+Lâm Đồng,Du lịch sinh thái,17,8.38,0.76,28.5,0.0,70.0
+Lâm Đồng,Du lịch sinh thái,18,8.15,0.03,27.8,0.0,45.0
+Lâm Đồng,Du lịch sinh thái,19,8.61,0.0,28.0,0.0,20.0
+Lâm Đồng,Du lịch sinh thái,20,8.57,0.0,27.5,0.0,20.0
+Lâm Đồng,Du lịch sinh thái,21,8.49,0.0,27.3,0.0,5.0
+Lâm Đồng,Du lịch sinh thái,22,8.45,0.0,27.1,0.0,0.0
+Lâm Đồng,Du lịch sinh thái,23,8.38,0.0,26.9,0.0,0.0
+Lạng Sơn,Du lịch núi,0,23.25,0.0,20.9,14.9,3.7
+Lạng Sơn,Du lịch núi,1,22.74,0.0,21.1,15.8,5.4
+Lạng Sơn,Du lịch núi,2,22.36,0.0,20.7,16.3,6.3
+Lạng Sơn,Du lịch núi,3,22.1,0.0,20.5,16.6,4.6
+Lạng Sơn,Du lịch núi,4,22.01,0.0,20.3,17.5,4.3
+Lạng Sơn,Du lịch núi,5,21.99,0.0,20.2,16.0,4.9
+Lạng Sơn,Du lịch núi,6,22.22,0.04,20.2,17.5,6.9
+Lạng Sơn,Du lịch núi,7,20.02,0.48,21.4,16.0,6.3
+Lạng Sơn,Du lịch núi,8,18.69,1.55,22.7,11.7,5.7
+Lạng Sơn,Du lịch núi,9,17.48,2.96,24.0,9.5,7.2
+Lạng Sơn,Du lịch núi,10,17.37,4.42,25.2,8.0,12.0
+Lạng Sơn,Du lịch núi,11,17.89,5.44,26.0,8.9,16.0
+Lạng Sơn,Du lịch núi,12,18.54,5.88,26.7,9.7,15.8
+Lạng Sơn,Du lịch núi,13,19.22,5.6,26.7,10.3,19.5
+Lạng Sơn,Du lịch núi,14,19.82,4.91,26.7,10.3,15.5
+Lạng Sơn,Du lịch núi,15,20.27,3.75,26.6,11.2,11.7
+Lạng Sơn,Du lịch núi,16,20.63,2.5,26.0,11.2,10.0
+Lạng Sơn,Du lịch núi,17,21.2,1.23,25.0,11.7,6.6
+Lạng Sơn,Du lịch núi,18,22.04,0.33,23.7,14.3,2.9
+Lạng Sơn,Du lịch núi,19,24.75,0.02,23.0,18.6,2.6
+Lạng Sơn,Du lịch núi,20,24.51,0.0,22.3,16.9,2.9
+Lạng Sơn,Du lịch núi,21,24.09,0.0,21.9,16.3,2.9
+Lạng Sơn,Du lịch núi,22,23.87,0.0,21.5,15.8,4.3
+Lạng Sơn,Du lịch núi,23,23.66,0.0,21.1,15.5,4.3
+Nghệ An,Du lịch sinh thái,0,38.21,0.0,24.6,49.3,3.2
+Nghệ An,Du lịch văn hóa,0,38.21,0.0,24.5,49.3,4.0
+Nghệ An,Du lịch sinh thái,1,39.06,0.0,24.6,52.7,4.6
+Nghệ An,Du lịch văn hóa,1,39.06,0.0,24.6,52.7,4.3
+Nghệ An,Du lịch sinh thái,2,39.53,0.0,24.3,53.0,4.6
+Nghệ An,Du lịch văn hóa,2,39.53,0.0,24.3,53.0,4.3
+Nghệ An,Du lịch sinh thái,3,39.51,0.0,24.1,54.2,4.6
+Nghệ An,Du lịch văn hóa,3,39.51,0.0,24.1,54.2,4.9
+Nghệ An,Du lịch văn hóa,4,39.26,0.0,23.9,51.6,4.3
+Nghệ An,Du lịch sinh thái,4,39.26,0.0,23.9,51.6,6.3
+Nghệ An,Du lịch sinh thái,5,39.23,0.0,23.7,52.7,5.4
+Nghệ An,Du lịch văn hóa,5,39.23,0.0,23.8,52.7,2.6
+Nghệ An,Du lịch văn hóa,6,39.6,0.02,23.8,53.0,3.7
+Nghệ An,Du lịch sinh thái,6,39.6,0.02,23.6,53.0,5.7
+Nghệ An,Du lịch văn hóa,7,36.97,0.38,24.6,44.7,4.3
+Nghệ An,Du lịch sinh thái,7,36.97,0.4,24.6,44.7,5.7
+Nghệ An,Du lịch văn hóa,8,30.75,1.4,25.7,31.2,4.6
+Nghệ An,Du lịch sinh thái,8,30.75,1.47,25.7,31.2,7.4
+Nghệ An,Du lịch sinh thái,9,25.83,2.94,26.9,20.6,9.7
+Nghệ An,Du lịch văn hóa,9,25.83,2.83,26.9,20.6,6.9
+Nghệ An,Du lịch sinh thái,10,23.13,4.47,27.9,16.9,12.6
+Nghệ An,Du lịch văn hóa,10,23.13,4.29,28.0,16.9,6.3
+Nghệ An,Du lịch sinh thái,11,22.05,5.69,28.6,15.8,12.9
+Nghệ An,Du lịch văn hóa,11,22.05,5.45,28.9,15.8,9.7
+Nghệ An,Du lịch sinh thái,12,21.74,6.36,29.0,14.6,12.0
+Nghệ An,Du lịch văn hóa,12,21.74,5.96,29.5,14.6,9.5
+Nghệ An,Du lịch văn hóa,13,21.52,5.89,29.7,14.0,10.3
+Nghệ An,Du lịch sinh thái,13,21.52,6.38,29.0,14.0,13.8
+Nghệ An,Du lịch văn hóa,14,21.23,5.29,29.6,13.5,9.5
+Nghệ An,Du lịch sinh thái,14,21.23,5.8,28.8,13.5,13.5
+Nghệ An,Du lịch sinh thái,15,20.66,4.54,28.6,12.6,11.7
+Nghệ An,Du lịch văn hóa,15,20.66,4.11,29.3,12.6,7.4
+Nghệ An,Du lịch văn hóa,16,20.03,2.77,28.7,11.5,4.6
+Nghệ An,Du lịch sinh thái,16,20.03,2.92,28.1,11.5,7.7
+Nghệ An,Du lịch sinh thái,17,19.95,1.43,27.4,10.6,4.3
+Nghệ An,Du lịch văn hóa,17,19.95,1.36,27.8,10.6,3.2
+Nghệ An,Du lịch văn hóa,18,21.76,0.36,26.7,14.0,4.3
+Nghệ An,Du lịch sinh thái,18,21.76,0.37,26.5,14.0,5.2
+Nghệ An,Du lịch sinh thái,19,26.37,0.02,26.4,18.1,4.0
+Nghệ An,Du lịch văn hóa,19,26.37,0.02,26.4,18.1,2.9
+Nghệ An,Du lịch văn hóa,20,29.26,0.0,25.9,23.5,2.3
+Nghệ An,Du lịch sinh thái,20,29.26,0.0,26.0,23.5,3.7
+Nghệ An,Du lịch sinh thái,21,32.11,0.0,25.7,33.5,3.7
+Nghệ An,Du lịch văn hóa,21,32.11,0.0,25.6,33.5,2.0
+Nghệ An,Du lịch văn hóa,22,34.94,0.0,25.2,43.8,2.3
+Nghệ An,Du lịch sinh thái,22,34.94,0.0,25.3,43.8,3.7
+Nghệ An,Du lịch văn hóa,23,37.18,0.0,24.9,46.7,3.2
+Nghệ An,Du lịch sinh thái,23,37.18,0.0,25.0,46.7,5.7
+Ninh Bình,Du lịch văn hóa,0,52.59,0.0,23.8,62.2,5.4
+Ninh Bình,Du lịch sinh thái,0,52.59,0.0,23.8,62.2,5.9
+Ninh Bình,Du lịch núi,0,52.59,0.0,23.9,62.2,6.3
+Ninh Bình,Du lịch núi,1,53.91,0.0,24.0,63.9,5.4
+Ninh Bình,Du lịch sinh thái,1,53.91,0.0,23.9,63.9,5.2
+Ninh Bình,Du lịch văn hóa,1,53.91,0.0,23.9,63.9,4.9
+Ninh Bình,Du lịch sinh thái,2,54.89,0.0,23.6,64.5,4.7
+Ninh Bình,Du lịch văn hóa,2,54.89,0.0,23.6,64.5,4.9
+Ninh Bình,Du lịch núi,2,54.89,0.0,23.7,64.5,4.6
+Ninh Bình,Du lịch sinh thái,3,55.75,0.0,23.4,64.5,3.9
+Ninh Bình,Du lịch văn hóa,3,55.75,0.0,23.4,64.5,3.4
+Ninh Bình,Du lịch núi,3,55.75,0.0,23.5,64.5,4.3
+Ninh Bình,Du lịch văn hóa,4,56.46,0.0,23.2,64.2,6.0
+Ninh Bình,Du lịch sinh thái,4,56.46,0.0,23.3,64.2,5.7
+Ninh Bình,Du lịch núi,4,56.46,0.0,23.3,64.2,5.4
+Ninh Bình,Du lịch sinh thái,5,57.49,0.0,23.1,64.8,4.7
+Ninh Bình,Du lịch văn hóa,5,57.49,0.0,23.1,64.8,4.9
+Ninh Bình,Du lịch núi,5,57.49,0.0,23.2,64.8,4.6
+Ninh Bình,Du lịch sinh thái,6,58.85,0.02,23.1,67.9,4.7
+Ninh Bình,Du lịch văn hóa,6,58.85,0.02,23.0,67.9,5.2
+Ninh Bình,Du lịch núi,6,58.85,0.02,23.2,67.9,4.3
+Ninh Bình,Du lịch sinh thái,7,54.89,0.42,24.1,65.3,4.9
+Ninh Bình,Du lịch văn hóa,7,54.89,0.41,24.0,65.3,4.6
+Ninh Bình,Du lịch núi,7,54.89,0.42,24.1,65.3,5.2
+Ninh Bình,Du lịch sinh thái,8,45.82,1.43,25.3,56.2,4.0
+Ninh Bình,Du lịch núi,8,45.82,1.43,25.3,56.2,4.0
+Ninh Bình,Du lịch văn hóa,8,45.82,1.42,25.2,56.2,4.0
+Ninh Bình,Du lịch núi,9,37.59,2.82,26.5,41.5,4.6
+Ninh Bình,Du lịch sinh thái,9,37.59,2.82,26.5,41.5,4.9
+Ninh Bình,Du lịch văn hóa,9,37.59,2.79,26.5,41.5,5.2
+Ninh Bình,Du lịch núi,10,32.77,4.27,27.6,32.4,5.4
+Ninh Bình,Du lịch văn hóa,10,32.77,4.22,27.7,32.4,5.4
+Ninh Bình,Du lịch sinh thái,10,32.77,4.27,27.6,32.4,5.4
+Ninh Bình,Du lịch sinh thái,11,30.8,5.42,28.4,28.1,7.0
+Ninh Bình,Du lịch văn hóa,11,30.8,5.36,28.4,28.1,7.2
+Ninh Bình,Du lịch núi,11,30.8,5.42,28.3,28.1,6.9
+Ninh Bình,Du lịch sinh thái,12,30.06,5.96,28.9,26.1,7.9
+Ninh Bình,Du lịch văn hóa,12,30.06,5.85,29.0,26.1,7.4
+Ninh Bình,Du lịch núi,12,30.06,5.96,28.8,26.1,8.3
+Ninh Bình,Du lịch sinh thái,13,29.43,5.94,28.8,26.9,8.6
+Ninh Bình,Du lịch văn hóa,13,29.43,5.76,29.0,26.9,8.3
+Ninh Bình,Du lịch núi,13,29.43,5.94,28.7,26.9,8.9
+Ninh Bình,Du lịch văn hóa,14,29.28,5.12,28.8,27.2,8.3
+Ninh Bình,Du lịch sinh thái,14,29.28,5.28,28.7,27.2,8.2
+Ninh Bình,Du lịch núi,14,29.28,5.28,28.6,27.2,8.0
+Ninh Bình,Du lịch núi,15,29.1,4.14,28.4,27.2,5.2
+Ninh Bình,Du lịch sinh thái,15,29.1,4.14,28.5,27.2,5.4
+Ninh Bình,Du lịch văn hóa,15,29.1,4.01,28.6,27.2,5.7
+Ninh Bình,Du lịch văn hóa,16,28.91,2.72,28.1,27.8,4.0
+Ninh Bình,Du lịch núi,16,28.91,2.79,27.8,27.8,3.7
+Ninh Bình,Du lịch sinh thái,16,28.91,2.79,28.0,27.8,3.9
+Ninh Bình,Du lịch núi,17,30.48,1.38,27.0,33.2,4.9
+Ninh Bình,Du lịch văn hóa,17,30.48,1.34,27.2,33.2,4.0
+Ninh Bình,Du lịch sinh thái,17,30.48,1.38,27.1,33.2,4.4
+Ninh Bình,Du lịch sinh thái,18,35.19,0.35,25.9,44.1,1.4
+Ninh Bình,Du lịch văn hóa,18,35.19,0.35,26.0,44.1,1.7
+Ninh Bình,Du lịch núi,18,35.19,0.35,25.9,44.1,1.1
+Ninh Bình,Du lịch văn hóa,19,41.17,0.02,25.5,53.9,2.6
+Ninh Bình,Du lịch sinh thái,19,41.17,0.02,25.5,53.9,2.0
+Ninh Bình,Du lịch núi,19,41.17,0.02,25.5,53.9,1.4
+Ninh Bình,Du lịch núi,20,44.87,0.0,25.0,57.3,3.7
+Ninh Bình,Du lịch văn hóa,20,44.87,0.0,25.0,57.3,3.2
+Ninh Bình,Du lịch sinh thái,20,44.87,0.0,25.0,57.3,3.4
+Ninh Bình,Du lịch văn hóa,21,47.26,0.0,24.6,59.6,3.2
+Ninh Bình,Du lịch núi,21,47.26,0.0,24.7,59.6,3.2
+Ninh Bình,Du lịch sinh thái,21,47.26,0.0,24.7,59.6,3.2
+Ninh Bình,Du lịch sinh thái,22,49.81,0.0,24.4,61.6,3.9
+Ninh Bình,Du lịch văn hóa,22,49.81,0.0,24.4,61.6,3.7
+Ninh Bình,Du lịch núi,22,49.81,0.0,24.4,61.6,4.0
+Ninh Bình,Du lịch núi,23,51.61,0.0,24.2,63.3,5.4
+Ninh Bình,Du lịch sinh thái,23,51.61,0.0,24.1,63.3,4.9
+Ninh Bình,Du lịch văn hóa,23,51.61,0.0,24.1,63.3,4.3
+Quảng Ngãi,Du lịch núi,0,8.04,0.0,26.9,0.0,20.0
+Quảng Ngãi,Du lịch sinh thái,0,13.67,0.0,24.4,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,0,13.31,0.0,22.0,6.3,2.0
+Quảng Ngãi,Du lịch núi,1,8.01,0.0,26.7,0.0,20.0
+Quảng Ngãi,Du lịch văn hóa,1,12.98,0.0,21.9,6.0,1.4
+Quảng Ngãi,Du lịch sinh thái,1,13.4,0.0,24.4,0.0,10.0
+Quảng Ngãi,Du lịch núi,2,7.91,0.0,26.7,0.0,20.0
+Quảng Ngãi,Du lịch sinh thái,2,13.03,0.0,24.2,0.0,15.0
+Quảng Ngãi,Du lịch văn hóa,2,12.64,0.0,21.5,6.0,1.7
+Quảng Ngãi,Du lịch núi,3,7.85,0.0,26.6,0.0,20.0
+Quảng Ngãi,Du lịch văn hóa,3,12.32,0.0,21.2,5.7,1.7
+Quảng Ngãi,Du lịch sinh thái,3,12.39,0.0,24.1,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,4,11.92,0.0,21.0,5.7,1.7
+Quảng Ngãi,Du lịch sinh thái,4,12.37,0.0,24.0,0.0,10.0
+Quảng Ngãi,Du lịch núi,4,7.94,0.0,26.5,0.0,20.0
+Quảng Ngãi,Du lịch núi,5,8.01,0.0,26.6,0.0,20.0
+Quảng Ngãi,Du lịch văn hóa,5,11.59,0.0,20.8,5.2,1.1
+Quảng Ngãi,Du lịch sinh thái,5,12.77,0.0,23.9,0.0,10.0
+Quảng Ngãi,Du lịch núi,6,8.25,0.0,26.6,0.0,20.0
+Quảng Ngãi,Du lịch văn hóa,6,11.44,0.03,20.8,5.2,0.9
+Quảng Ngãi,Du lịch sinh thái,6,13.96,0.0,23.9,0.0,15.0
+Quảng Ngãi,Du lịch sinh thái,7,12.71,0.29,24.5,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,7,10.52,0.55,22.2,6.6,2.3
+Quảng Ngãi,Du lịch núi,7,7.84,0.3,26.7,0.0,25.0
+Quảng Ngãi,Du lịch sinh thái,8,10.81,1.37,25.5,0.0,10.0
+Quảng Ngãi,Du lịch núi,8,8.04,1.44,26.7,0.0,20.0
+Quảng Ngãi,Du lịch văn hóa,8,9.1,1.88,24.0,4.3,1.1
+Quảng Ngãi,Du lịch núi,9,8.22,2.84,26.7,0.0,15.0
+Quảng Ngãi,Du lịch văn hóa,9,8.32,3.61,25.9,4.0,6.0
+Quảng Ngãi,Du lịch sinh thái,9,9.58,2.77,26.6,0.0,10.0
+Quảng Ngãi,Du lịch sinh thái,10,9.18,4.21,27.4,0.0,15.0
+Quảng Ngãi,Du lịch văn hóa,10,8.1,5.43,27.5,3.2,15.5
+Quảng Ngãi,Du lịch núi,10,8.57,4.2,26.7,0.0,25.0
+Quảng Ngãi,Du lịch sinh thái,11,9.35,5.15,27.8,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,11,8.01,6.79,28.6,3.4,18.6
+Quảng Ngãi,Du lịch núi,11,8.97,5.25,26.7,0.0,20.0
+Quảng Ngãi,Du lịch núi,12,9.33,5.65,26.8,0.0,15.0
+Quảng Ngãi,Du lịch văn hóa,12,7.94,7.5,29.3,3.2,24.4
+Quảng Ngãi,Du lịch sinh thái,12,9.6,5.56,28.0,0.0,15.0
+Quảng Ngãi,Du lịch núi,13,9.56,5.48,27.1,0.0,15.0
+Quảng Ngãi,Du lịch văn hóa,13,7.97,7.19,29.5,3.2,25.8
+Quảng Ngãi,Du lịch sinh thái,13,9.84,5.34,28.2,0.0,15.0
+Quảng Ngãi,Du lịch núi,14,9.59,4.51,27.2,0.0,10.0
+Quảng Ngãi,Du lịch sinh thái,14,9.85,4.36,27.9,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,14,8.11,6.0,29.5,3.2,20.6
+Quảng Ngãi,Du lịch sinh thái,15,9.86,3.16,27.5,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,15,8.33,4.41,28.9,3.2,22.6
+Quảng Ngãi,Du lịch núi,15,9.56,3.14,27.3,0.0,15.0
+Quảng Ngãi,Du lịch văn hóa,16,8.54,2.73,28.1,3.2,21.5
+Quảng Ngãi,Du lịch sinh thái,16,9.67,1.71,27.1,0.0,5.0
+Quảng Ngãi,Du lịch núi,16,9.37,1.65,27.3,0.0,15.0
+Quảng Ngãi,Du lịch sinh thái,17,9.76,0.47,26.5,0.0,10.0
+Quảng Ngãi,Du lịch núi,17,9.23,0.44,27.4,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,17,8.9,1.21,27.0,3.2,17.5
+Quảng Ngãi,Du lịch núi,18,9.11,0.0,27.3,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,18,9.83,0.23,25.5,3.4,12.3
+Quảng Ngãi,Du lịch sinh thái,18,10.62,0.0,26.0,0.0,10.0
+Quảng Ngãi,Du lịch núi,19,8.67,0.0,27.3,0.0,15.0
+Quảng Ngãi,Du lịch sinh thái,19,11.32,0.0,26.0,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,19,12.11,0.0,24.8,4.0,4.3
+Quảng Ngãi,Du lịch sinh thái,20,12.5,0.0,25.6,0.0,15.0
+Quảng Ngãi,Du lịch núi,20,8.47,0.0,27.2,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,20,12.76,0.0,24.0,4.6,4.3
+Quảng Ngãi,Du lịch sinh thái,21,13.64,0.0,25.3,0.0,10.0
+Quảng Ngãi,Du lịch núi,21,8.46,0.0,27.2,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,21,13.19,0.0,23.4,5.2,3.7
+Quảng Ngãi,Du lịch sinh thái,22,14.37,0.0,25.0,0.0,5.0
+Quảng Ngãi,Du lịch núi,22,8.44,0.0,27.1,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,22,13.45,0.0,22.9,6.0,2.9
+Quảng Ngãi,Du lịch sinh thái,23,14.33,0.0,24.7,0.0,5.0
+Quảng Ngãi,Du lịch núi,23,8.34,0.0,27.0,0.0,10.0
+Quảng Ngãi,Du lịch văn hóa,23,13.53,0.0,22.4,6.3,2.3
+Quảng Ninh,Du lịch núi,0,25.75,0.0,17.3,24.4,9.2
+Quảng Ninh,Du lịch văn hóa,0,20.12,0.0,23.6,10.9,3.4
+Quảng Ninh,Du lịch sinh thái,0,24.47,0.0,23.7,19.1,4.3
+Quảng Ninh,Du lịch núi,1,25.94,0.0,17.4,25.5,9.2
+Quảng Ninh,Du lịch sinh thái,1,25.0,0.0,23.8,20.5,5.0
+Quảng Ninh,Du lịch văn hóa,1,20.43,0.0,23.7,12.3,3.7
+Quảng Ninh,Du lịch núi,2,26.03,0.0,17.1,26.1,8.6
+Quảng Ninh,Du lịch sinh thái,2,25.46,0.0,23.5,21.9,5.6
+Quảng Ninh,Du lịch văn hóa,2,20.65,0.0,23.4,13.8,5.2
+Quảng Ninh,Du lịch sinh thái,3,25.74,0.0,23.3,21.6,7.3
+Quảng Ninh,Du lịch núi,3,25.74,0.0,16.9,25.8,8.0
+Quảng Ninh,Du lịch văn hóa,3,20.74,0.0,23.2,13.5,6.3
+Quảng Ninh,Du lịch sinh thái,4,25.81,0.0,23.2,22.5,7.3
+Quảng Ninh,Du lịch núi,4,25.25,0.0,16.8,24.9,8.3
+Quảng Ninh,Du lịch văn hóa,4,20.72,0.0,23.0,14.3,6.6
+Quảng Ninh,Du lịch sinh thái,5,25.75,0.0,23.0,21.8,6.6
+Quảng Ninh,Du lịch núi,5,24.69,0.0,16.6,22.9,7.7
+Quảng Ninh,Du lịch văn hóa,5,20.59,0.0,22.9,12.9,6.3
+Quảng Ninh,Du lịch núi,6,24.37,0.03,16.7,20.9,7.2
+Quảng Ninh,Du lịch sinh thái,6,25.87,0.03,23.1,21.3,6.0
+Quảng Ninh,Du lịch văn hóa,6,20.46,0.04,23.0,11.7,5.7
+Quảng Ninh,Du lịch sinh thái,7,23.1,0.48,24.2,16.9,5.9
+Quảng Ninh,Du lịch núi,7,21.98,0.48,17.8,18.6,8.6
+Quảng Ninh,Du lịch văn hóa,7,19.03,0.49,24.1,9.7,5.4
+Quảng Ninh,Du lịch văn hóa,8,18.24,1.65,25.3,8.6,5.7
+Quảng Ninh,Du lịch sinh thái,8,21.08,1.62,25.4,13.3,6.0
+Quảng Ninh,Du lịch núi,8,19.72,1.56,18.9,12.9,8.3
+Quảng Ninh,Du lịch núi,9,18.39,2.99,20.2,9.2,11.2
+Quảng Ninh,Du lịch văn hóa,9,17.71,3.11,26.3,6.0,4.9
+Quảng Ninh,Du lịch sinh thái,9,19.56,3.09,26.5,8.9,5.6
+Quảng Ninh,Du lịch sinh thái,10,19.28,4.49,27.3,7.6,7.3
+Quảng Ninh,Du lịch núi,10,18.33,4.27,21.3,6.6,16.6
+Quảng Ninh,Du lịch văn hóa,10,17.98,4.57,27.2,6.0,5.7
+Quảng Ninh,Du lịch văn hóa,11,18.6,5.6,27.7,6.3,8.3
+Quảng Ninh,Du lịch sinh thái,11,19.56,5.58,27.8,8.0,9.5
+Quảng Ninh,Du lịch núi,11,18.94,5.22,22.0,6.9,20.3
+Quảng Ninh,Du lịch núi,12,19.83,5.53,22.3,7.7,20.6
+Quảng Ninh,Du lịch văn hóa,12,19.24,6.14,28.0,8.6,9.5
+Quảng Ninh,Du lịch sinh thái,12,20.01,6.17,28.2,9.6,10.6
+Quảng Ninh,Du lịch sinh thái,13,20.28,6.1,28.2,10.3,9.6
+Quảng Ninh,Du lịch văn hóa,13,19.6,6.04,28.1,9.2,8.3
+Quảng Ninh,Du lịch núi,13,20.55,5.29,22.4,8.6,21.2
+Quảng Ninh,Du lịch núi,14,21.11,4.63,22.2,10.0,14.0
+Quảng Ninh,Du lịch sinh thái,14,20.47,5.3,28.0,10.9,8.2
+Quảng Ninh,Du lịch văn hóa,14,19.75,5.22,27.9,9.5,7.4
+Quảng Ninh,Du lịch sinh thái,15,20.33,4.13,27.8,10.6,5.9
+Quảng Ninh,Du lịch văn hóa,15,19.56,4.09,27.6,9.2,4.9
+Quảng Ninh,Du lịch núi,15,21.29,3.73,22.0,11.5,13.8
+Quảng Ninh,Du lịch văn hóa,16,19.16,2.7,27.0,8.3,3.7
+Quảng Ninh,Du lịch sinh thái,16,19.94,2.73,27.2,9.0,4.6
+Quảng Ninh,Du lịch núi,16,21.06,2.51,21.4,11.7,11.5
+Quảng Ninh,Du lịch văn hóa,17,18.87,1.32,26.2,7.7,2.9
+Quảng Ninh,Du lịch sinh thái,17,19.81,1.33,26.4,8.9,3.4
+Quảng Ninh,Du lịch núi,17,20.8,1.24,20.3,11.2,8.9
+Quảng Ninh,Du lịch núi,18,21.28,0.33,19.0,12.6,7.7
+Quảng Ninh,Du lịch sinh thái,18,20.52,0.34,25.4,10.3,2.6
+Quảng Ninh,Du lịch văn hóa,18,18.83,0.33,25.2,8.0,2.6
+Quảng Ninh,Du lịch sinh thái,19,22.16,0.01,25.1,13.2,2.0
+Quảng Ninh,Du lịch văn hóa,19,19.44,0.01,25.0,7.2,1.7
+Quảng Ninh,Du lịch núi,19,23.32,0.02,18.5,15.2,4.0
+Quảng Ninh,Du lịch núi,20,23.98,0.0,18.1,17.8,3.4
+Quảng Ninh,Du lịch văn hóa,20,19.51,0.0,24.6,7.2,2.3
+Quảng Ninh,Du lịch sinh thái,20,22.83,0.0,24.7,13.9,2.3
+Quảng Ninh,Du lịch sinh thái,21,23.31,0.0,24.4,14.9,1.9
+Quảng Ninh,Du lịch văn hóa,21,19.63,0.0,24.3,8.0,1.7
+Quảng Ninh,Du lịch núi,21,24.33,0.0,17.8,18.9,4.3
+Quảng Ninh,Du lịch sinh thái,22,23.86,0.0,24.2,16.6,3.0
+Quảng Ninh,Du lịch núi,22,24.92,0.0,17.6,22.6,5.7
+Quảng Ninh,Du lịch văn hóa,22,19.81,0.0,24.1,9.2,3.2
+Quảng Ninh,Du lịch văn hóa,23,19.97,0.0,23.8,9.7,3.4
+Quảng Ninh,Du lịch núi,23,25.45,0.0,17.5,24.1,9.2
+Quảng Ninh,Du lịch sinh thái,23,24.27,0.0,23.9,17.6,3.7
+Quảng Trị,Du lịch văn hóa,0,17.37,0.0,24.9,6.9,6.0
+Quảng Trị,Du lịch sinh thái,0,13.83,0.0,23.3,4.0,18.8
+Quảng Trị,Du lịch sinh thái,1,13.5,0.0,23.4,3.4,19.1
+Quảng Trị,Du lịch văn hóa,1,17.55,0.0,24.9,7.7,6.3
+Quảng Trị,Du lịch sinh thái,2,13.11,0.0,23.2,2.3,19.5
+Quảng Trị,Du lịch văn hóa,2,17.64,0.0,24.6,7.7,5.2
+Quảng Trị,Du lịch văn hóa,3,17.7,0.0,24.4,8.9,6.3
+Quảng Trị,Du lịch sinh thái,3,12.8,0.0,23.1,2.3,20.5
+Quảng Trị,Du lịch sinh thái,4,12.51,0.0,22.9,2.0,21.9
+Quảng Trị,Du lịch văn hóa,4,17.68,0.0,24.2,8.6,6.6
+Quảng Trị,Du lịch văn hóa,5,17.71,0.0,24.0,9.2,8.9
+Quảng Trị,Du lịch sinh thái,5,12.34,0.0,22.8,2.3,23.2
+Quảng Trị,Du lịch sinh thái,6,12.34,0.02,22.8,2.6,23.8
+Quảng Trị,Du lịch văn hóa,6,18.02,0.02,24.1,10.0,7.4
+Quảng Trị,Du lịch sinh thái,7,13.15,0.4,23.8,5.7,23.5
+Quảng Trị,Du lịch văn hóa,7,17.15,0.49,25.2,10.6,7.2
+Quảng Trị,Du lịch văn hóa,8,15.57,1.7,26.7,8.9,8.0
+Quảng Trị,Du lịch sinh thái,8,12.99,1.43,25.0,5.4,23.8
+Quảng Trị,Du lịch sinh thái,9,12.83,2.85,26.3,5.2,24.9
+Quảng Trị,Du lịch văn hóa,9,14.25,3.31,28.2,6.9,11.5
+Quảng Trị,Du lịch sinh thái,10,12.74,4.28,27.4,4.0,28.8
+Quảng Trị,Du lịch văn hóa,10,13.39,4.87,29.4,6.3,19.8
+Quảng Trị,Du lịch văn hóa,11,13.01,6.05,30.1,5.4,22.6
+Quảng Trị,Du lịch sinh thái,11,12.76,5.42,28.1,4.0,34.1
+Quảng Trị,Du lịch văn hóa,12,12.93,6.56,30.3,4.9,27.2
+Quảng Trị,Du lịch sinh thái,12,12.92,6.03,28.7,3.7,35.4
+Quảng Trị,Du lịch văn hóa,13,13.13,6.18,30.2,4.0,28.4
+Quảng Trị,Du lịch sinh thái,13,13.15,5.88,28.8,3.2,36.0
+Quảng Trị,Du lịch sinh thái,14,13.34,5.03,28.4,3.4,31.9
+Quảng Trị,Du lịch văn hóa,14,13.35,5.3,29.9,4.0,26.1
+Quảng Trị,Du lịch sinh thái,15,13.4,3.94,28.0,3.2,25.4
+Quảng Trị,Du lịch văn hóa,15,13.46,4.07,29.5,4.0,22.6
+Quảng Trị,Du lịch sinh thái,16,13.45,2.63,27.4,2.9,19.2
+Quảng Trị,Du lịch văn hóa,16,13.52,2.6,28.9,3.7,18.6
+Quảng Trị,Du lịch văn hóa,17,13.56,1.21,28.0,4.0,12.3
+Quảng Trị,Du lịch sinh thái,17,13.42,1.28,26.4,2.9,15.8
+Quảng Trị,Du lịch văn hóa,18,13.95,0.26,27.0,4.3,8.6
+Quảng Trị,Du lịch sinh thái,18,13.39,0.32,25.1,2.3,12.9
+Quảng Trị,Du lịch sinh thái,19,14.14,0.01,24.6,4.0,13.0
+Quảng Trị,Du lịch văn hóa,19,15.21,0.0,26.7,5.2,5.2
+Quảng Trị,Du lịch sinh thái,20,14.21,0.0,24.2,3.7,12.6
+Quảng Trị,Du lịch văn hóa,20,15.74,0.0,26.3,5.2,2.9
+Quảng Trị,Du lịch sinh thái,21,14.23,0.0,24.0,3.7,13.8
+Quảng Trị,Du lịch văn hóa,21,16.23,0.0,25.9,5.4,3.2
+Quảng Trị,Du lịch sinh thái,22,14.24,0.0,23.7,3.7,15.2
+Quảng Trị,Du lịch văn hóa,22,16.73,0.0,25.6,5.7,3.4
+Quảng Trị,Du lịch sinh thái,23,14.12,0.0,23.5,4.3,16.8
+Quảng Trị,Du lịch văn hóa,23,17.16,0.0,25.2,6.0,4.0
+Sapa,Du lịch núi,0,25.74,0.0,11.5,23.9,10.1
+Sapa,Du lịch văn hóa,0,30.1,0.0,16.3,33.8,3.2
+Sapa,Du lịch văn hóa,1,29.46,0.0,16.3,33.8,3.0
+Sapa,Du lịch núi,1,25.25,0.0,11.6,24.8,10.9
+Sapa,Du lịch văn hóa,2,28.82,0.0,16.0,32.1,2.4
+Sapa,Du lịch núi,2,24.74,0.0,11.2,24.8,11.1
+Sapa,Du lịch văn hóa,3,28.18,0.0,15.9,31.5,2.6
+Sapa,Du lịch núi,3,24.29,0.0,11.1,26.1,11.8
+Sapa,Du lịch núi,4,23.88,0.0,10.9,26.6,12.2
+Sapa,Du lịch văn hóa,4,27.22,0.0,15.7,31.5,4.0
+Sapa,Du lịch văn hóa,5,26.11,0.0,15.6,28.9,3.9
+Sapa,Du lịch núi,5,23.41,0.0,10.8,26.1,11.6
+Sapa,Du lịch núi,6,23.12,0.01,10.8,25.4,11.9
+Sapa,Du lịch văn hóa,6,25.34,0.01,15.6,26.9,4.3
+Sapa,Du lịch văn hóa,7,23.59,0.29,16.6,22.3,4.9
+Sapa,Du lịch núi,7,20.78,0.29,11.8,20.2,12.8
+Sapa,Du lịch văn hóa,8,21.39,1.17,17.9,19.2,6.2
+Sapa,Du lịch núi,8,18.96,1.17,13.2,16.8,16.5
+Sapa,Du lịch núi,9,16.58,2.51,14.5,11.7,19.1
+Sapa,Du lịch văn hóa,9,18.49,2.52,19.0,14.3,5.9
+Sapa,Du lịch núi,10,15.27,3.94,15.6,10.4,22.3
+Sapa,Du lịch văn hóa,10,17.18,3.93,20.0,12.3,8.3
+Sapa,Du lịch văn hóa,11,16.15,5.02,20.8,10.3,8.9
+Sapa,Du lịch núi,11,14.12,5.06,16.5,9.2,26.3
+Sapa,Du lịch văn hóa,12,15.42,5.49,21.2,9.7,10.9
+Sapa,Du lịch núi,12,13.44,5.58,17.0,8.9,28.8
+Sapa,Du lịch núi,13,13.13,5.57,17.2,8.7,29.7
+Sapa,Du lịch văn hóa,13,15.03,5.47,21.4,10.0,10.7
+Sapa,Du lịch văn hóa,14,14.67,4.83,21.4,8.9,10.5
+Sapa,Du lịch núi,14,12.92,4.94,17.1,7.4,28.5
+Sapa,Du lịch núi,15,12.84,4.04,17.0,7.3,25.1
+Sapa,Du lịch văn hóa,15,14.66,3.98,21.3,8.6,8.7
+Sapa,Du lịch văn hóa,16,14.93,2.75,20.8,8.9,8.7
+Sapa,Du lịch núi,16,12.97,2.76,16.5,7.8,23.9
+Sapa,Du lịch núi,17,13.64,1.47,15.5,8.2,19.3
+Sapa,Du lịch văn hóa,17,15.93,1.48,19.9,9.7,5.9
+Sapa,Du lịch núi,18,15.2,0.46,13.9,8.5,14.5
+Sapa,Du lịch văn hóa,18,17.86,0.46,18.5,10.9,4.2
+Sapa,Du lịch núi,19,21.38,0.04,13.2,13.7,9.5
+Sapa,Du lịch văn hóa,19,24.58,0.04,18.0,18.6,2.1
+Sapa,Du lịch văn hóa,20,26.55,0.0,17.5,23.2,2.4
+Sapa,Du lịch núi,20,22.9,0.0,12.6,16.8,8.7
+Sapa,Du lịch núi,21,24.0,0.0,12.3,18.8,8.5
+Sapa,Du lịch văn hóa,21,27.94,0.0,17.1,27.2,2.4
+Sapa,Du lịch núi,22,24.95,0.0,12.0,20.1,8.0
+Sapa,Du lịch văn hóa,22,29.11,0.0,16.8,29.5,3.2
+Sapa,Du lịch núi,23,25.63,0.0,11.8,22.1,9.2
+Sapa,Du lịch văn hóa,23,29.97,0.0,16.6,32.7,2.7
+Sơn La,Du lịch sinh thái,0,31.7,0.0,18.4,31.2,3.2
+Sơn La,Du lịch sinh thái,1,32.12,0.0,18.6,33.0,3.7
+Sơn La,Du lịch sinh thái,2,32.2,0.0,18.3,33.5,3.9
+Sơn La,Du lịch sinh thái,3,31.76,0.0,18.1,31.2,4.9
+Sơn La,Du lịch sinh thái,4,31.18,0.0,17.9,31.2,4.0
+Sơn La,Du lịch sinh thái,5,30.43,0.0,17.8,30.4,3.4
+Sơn La,Du lịch sinh thái,6,29.84,0.01,17.8,30.1,3.9
+Sơn La,Du lịch sinh thái,7,26.19,0.33,18.9,23.8,4.3
+Sơn La,Du lịch sinh thái,8,23.03,1.26,20.3,19.5,4.7
+Sơn La,Du lịch sinh thái,9,19.42,2.6,21.7,14.6,7.7
+Sơn La,Du lịch sinh thái,10,17.33,4.07,22.9,11.2,11.7
+Sơn La,Du lịch sinh thái,11,16.3,5.27,23.8,10.0,15.8
+Sơn La,Du lịch sinh thái,12,15.73,5.81,24.4,9.5,18.9
+Sơn La,Du lịch sinh thái,13,15.46,5.78,24.6,8.0,18.9
+Sơn La,Du lịch sinh thái,14,15.39,5.1,24.3,8.0,16.6
+Sơn La,Du lịch sinh thái,15,15.67,3.97,24.3,9.2,11.6
+Sơn La,Du lịch sinh thái,16,16.11,2.59,23.7,10.0,9.9
+Sơn La,Du lịch sinh thái,17,17.15,1.32,22.6,11.5,5.3
+Sơn La,Du lịch sinh thái,18,19.11,0.37,21.0,13.5,2.9
+Sơn La,Du lịch sinh thái,19,23.69,0.02,20.2,17.8,1.9
+Sơn La,Du lịch sinh thái,20,26.13,0.0,19.6,20.1,2.3
+Sơn La,Du lịch sinh thái,21,27.9,0.0,19.2,24.4,1.4
+Sơn La,Du lịch sinh thái,22,29.56,0.0,18.9,26.9,1.7
+Sơn La,Du lịch sinh thái,23,30.93,0.0,18.6,29.8,3.0
+Tây Ninh,Du lịch núi,0,27.74,0.0,22.6,24.1,1.7
+Tây Ninh,Du lịch văn hóa,0,27.74,0.0,25.8,24.1,1.7
+Tây Ninh,Du lịch văn hóa,1,28.11,0.0,25.7,25.8,1.1
+Tây Ninh,Du lịch núi,1,28.11,0.0,22.5,25.8,1.7
+Tây Ninh,Du lịch núi,2,28.74,0.0,22.1,28.4,4.0
+Tây Ninh,Du lịch văn hóa,2,28.74,0.0,25.3,28.4,3.2
+Tây Ninh,Du lịch văn hóa,3,29.6,0.0,25.0,31.2,2.6
+Tây Ninh,Du lịch núi,3,29.6,0.0,21.9,31.2,2.3
+Tây Ninh,Du lịch núi,4,30.47,0.0,21.6,33.0,1.1
+Tây Ninh,Du lịch văn hóa,4,30.47,0.0,24.8,33.0,1.1
+Tây Ninh,Du lịch núi,5,31.53,0.0,21.5,37.0,0.3
+Tây Ninh,Du lịch văn hóa,5,31.53,0.0,24.6,37.0,0.9
+Tây Ninh,Du lịch núi,6,33.16,0.01,21.4,38.1,0.0
+Tây Ninh,Du lịch văn hóa,6,33.16,0.01,24.5,38.1,0.6
+Tây Ninh,Du lịch văn hóa,7,29.58,0.46,25.8,35.5,0.9
+Tây Ninh,Du lịch núi,7,29.58,0.46,22.6,35.5,1.1
+Tây Ninh,Du lịch núi,8,23.15,1.87,24.0,18.6,0.6
+Tây Ninh,Du lịch văn hóa,8,23.15,1.87,27.4,18.6,0.3
+Tây Ninh,Du lịch núi,9,19.28,3.78,25.4,5.2,3.7
+Tây Ninh,Du lịch văn hóa,9,19.28,3.79,28.9,5.2,1.7
+Tây Ninh,Du lịch núi,10,17.81,5.7,26.7,2.6,6.0
+Tây Ninh,Du lịch văn hóa,10,17.81,5.71,30.3,2.6,4.9
+Tây Ninh,Du lịch núi,11,16.97,7.12,27.7,2.0,9.5
+Tây Ninh,Du lịch văn hóa,11,16.97,7.18,31.3,2.0,8.0
+Tây Ninh,Du lịch văn hóa,12,16.48,7.66,32.0,3.2,10.0
+Tây Ninh,Du lịch núi,12,16.48,7.65,28.4,3.2,11.2
+Tây Ninh,Du lịch núi,13,16.21,7.04,28.6,3.7,12.3
+Tây Ninh,Du lịch văn hóa,13,16.21,7.08,32.2,3.7,11.2
+Tây Ninh,Du lịch núi,14,16.07,5.78,28.7,3.4,11.7
+Tây Ninh,Du lịch văn hóa,14,16.07,5.75,32.2,3.4,9.5
+Tây Ninh,Du lịch núi,15,16.08,4.29,28.4,4.0,10.9
+Tây Ninh,Du lịch văn hóa,15,16.08,4.19,32.0,4.0,10.3
+Tây Ninh,Du lịch văn hóa,16,16.21,2.58,31.3,3.4,10.3
+Tây Ninh,Du lịch núi,16,16.21,2.63,27.8,3.4,14.0
+Tây Ninh,Du lịch văn hóa,17,16.98,1.23,30.3,4.0,6.9
+Tây Ninh,Du lịch núi,17,16.98,1.24,26.9,4.0,6.6
+Tây Ninh,Du lịch núi,18,20.14,0.25,25.6,8.9,4.3
+Tây Ninh,Du lịch văn hóa,18,20.14,0.25,28.9,8.9,5.4
+Tây Ninh,Du lịch văn hóa,19,26.14,0.0,28.2,24.6,1.1
+Tây Ninh,Du lịch núi,19,26.14,0.0,24.9,24.6,3.2
+Tây Ninh,Du lịch văn hóa,20,27.7,0.0,27.6,27.8,2.3
+Tây Ninh,Du lịch núi,20,27.7,0.0,24.4,27.8,5.2
+Tây Ninh,Du lịch văn hóa,21,28.0,0.0,27.0,26.9,2.3
+Tây Ninh,Du lịch núi,21,28.0,0.0,23.8,26.9,3.7
+Tây Ninh,Du lịch văn hóa,22,27.92,0.0,26.5,25.2,2.0
+Tây Ninh,Du lịch núi,22,27.92,0.0,23.3,25.2,2.9
+Tây Ninh,Du lịch núi,23,27.82,0.0,22.9,24.9,2.9
+Tây Ninh,Du lịch văn hóa,23,27.82,0.0,26.1,24.9,2.0
+Thanh Hóa,Du lịch sinh thái,0,23.45,0.0,24.5,14.3,7.4
+Thanh Hóa,Du lịch văn hóa,0,41.3,0.0,23.8,53.3,6.0
+Thanh Hóa,Du lịch sinh thái,1,23.87,0.0,24.5,17.5,6.6
+Thanh Hóa,Du lịch văn hóa,1,42.51,0.0,23.9,55.0,4.9
+Thanh Hóa,Du lịch sinh thái,2,24.24,0.0,24.2,18.3,7.7
+Thanh Hóa,Du lịch văn hóa,2,43.44,0.0,23.6,57.9,4.9
+Thanh Hóa,Du lịch văn hóa,3,43.91,0.0,23.4,58.5,4.3
+Thanh Hóa,Du lịch sinh thái,3,24.56,0.0,24.0,19.2,5.4
+Thanh Hóa,Du lịch sinh thái,4,24.89,0.0,23.8,20.6,7.2
+Thanh Hóa,Du lịch văn hóa,4,44.1,0.0,23.2,60.5,4.3
+Thanh Hóa,Du lịch sinh thái,5,25.29,0.0,23.7,22.6,6.9
+Thanh Hóa,Du lịch văn hóa,5,44.1,0.0,23.0,60.5,4.0
+Thanh Hóa,Du lịch sinh thái,6,25.94,0.02,23.6,23.8,6.0
+Thanh Hóa,Du lịch văn hóa,6,44.31,0.02,23.0,60.2,4.6
+Thanh Hóa,Du lịch sinh thái,7,25.6,0.41,24.5,20.9,7.4
+Thanh Hóa,Du lịch văn hóa,7,41.66,0.4,23.9,50.4,5.4
+Thanh Hóa,Du lịch sinh thái,8,24.42,1.45,25.6,18.3,7.4
+Thanh Hóa,Du lịch văn hóa,8,35.36,1.41,25.1,36.7,4.3
+Thanh Hóa,Du lịch sinh thái,9,23.38,2.89,26.7,15.8,10.6
+Thanh Hóa,Du lịch văn hóa,9,28.94,2.79,26.4,24.1,4.3
+Thanh Hóa,Du lịch sinh thái,10,23.04,4.37,27.6,14.0,12.0
+Thanh Hóa,Du lịch văn hóa,10,25.58,4.22,27.5,18.6,4.9
+Thanh Hóa,Du lịch sinh thái,11,23.16,5.58,28.2,14.9,13.5
+Thanh Hóa,Du lịch văn hóa,11,24.01,5.39,28.3,15.5,4.6
+Thanh Hóa,Du lịch sinh thái,12,23.4,6.14,28.5,14.9,15.2
+Thanh Hóa,Du lịch văn hóa,12,23.5,6.0,29.0,14.6,5.2
+Thanh Hóa,Du lịch sinh thái,13,23.32,6.16,28.4,14.3,17.2
+Thanh Hóa,Du lịch văn hóa,13,23.37,5.93,29.0,14.9,4.9
+Thanh Hóa,Du lịch sinh thái,14,22.92,5.55,28.2,13.2,13.2
+Thanh Hóa,Du lịch văn hóa,14,23.54,5.13,29.1,17.5,7.2
+Thanh Hóa,Du lịch sinh thái,15,22.18,4.39,27.9,11.7,14.6
+Thanh Hóa,Du lịch văn hóa,15,23.6,4.02,28.8,17.2,6.6
+Thanh Hóa,Du lịch sinh thái,16,21.29,2.93,27.4,10.6,13.5
+Thanh Hóa,Du lịch văn hóa,16,23.62,2.57,28.2,17.5,5.4
+Thanh Hóa,Du lịch sinh thái,17,20.59,1.39,26.7,10.0,8.6
+Thanh Hóa,Du lịch văn hóa,17,24.07,1.27,27.3,18.1,2.3
+Thanh Hóa,Du lịch sinh thái,18,20.59,0.36,26.0,9.7,7.2
+Thanh Hóa,Du lịch văn hóa,18,26.25,0.33,26.2,24.4,3.7
+Thanh Hóa,Du lịch sinh thái,19,21.62,0.02,26.0,9.2,6.6
+Thanh Hóa,Du lịch văn hóa,19,30.44,0.02,25.8,28.7,1.7
+Thanh Hóa,Du lịch văn hóa,20,33.3,0.0,25.2,34.1,2.3
+Thanh Hóa,Du lịch sinh thái,20,22.01,0.0,25.7,10.0,6.3
+Thanh Hóa,Du lịch sinh thái,21,22.29,0.0,25.5,10.0,8.6
+Thanh Hóa,Du lịch văn hóa,21,35.58,0.0,24.7,42.7,4.3
+Thanh Hóa,Du lịch văn hóa,22,38.04,0.0,24.4,47.0,4.3
+Thanh Hóa,Du lịch sinh thái,22,22.79,0.0,25.2,10.6,9.2
+Thanh Hóa,Du lịch sinh thái,23,23.3,0.0,24.9,12.6,9.7
+Thanh Hóa,Du lịch văn hóa,23,40.12,0.0,24.1,51.0,5.4
+Thành phố Hồ Chí Minh,Du lịch văn hóa,0,31.51,0.0,26.1,32.5,0.2
+Thành phố Hồ Chí Minh,Du lịch đô thị,0,31.37,0.0,26.2,31.8,0.0
+Thành phố Hồ Chí Minh,Du lịch núi,0,12.83,0.0,26.5,0.6,21.2
+Thành phố Hồ Chí Minh,Du lịch sinh thái,0,12.83,0.0,27.1,0.6,21.2
+Thành phố Hồ Chí Minh,Du lịch đô thị,1,30.63,0.0,26.3,30.1,0.6
+Thành phố Hồ Chí Minh,Du lịch văn hóa,1,30.84,0.0,26.2,30.8,0.7
+Thành phố Hồ Chí Minh,Du lịch sinh thái,1,12.7,0.0,27.0,0.9,19.2
+Thành phố Hồ Chí Minh,Du lịch núi,1,12.7,0.0,26.4,0.9,19.2
+Thành phố Hồ Chí Minh,Du lịch sinh thái,2,12.71,0.0,26.8,0.9,28.7
+Thành phố Hồ Chí Minh,Du lịch văn hóa,2,30.67,0.0,25.8,29.7,1.9
+Thành phố Hồ Chí Minh,Du lịch đô thị,2,30.42,0.0,25.9,28.9,2.0
+Thành phố Hồ Chí Minh,Du lịch núi,2,12.71,0.0,26.2,0.9,28.7
+Thành phố Hồ Chí Minh,Du lịch văn hóa,3,30.92,0.0,25.5,30.5,1.5
+Thành phố Hồ Chí Minh,Du lịch đô thị,3,30.7,0.0,25.7,29.2,1.4
+Thành phố Hồ Chí Minh,Du lịch sinh thái,3,12.84,0.0,26.6,1.4,24.6
+Thành phố Hồ Chí Minh,Du lịch núi,3,12.84,0.0,26.0,1.4,24.6
+Thành phố Hồ Chí Minh,Du lịch văn hóa,4,31.44,0.0,25.3,31.7,1.1
+Thành phố Hồ Chí Minh,Du lịch núi,4,13.04,0.0,25.9,1.4,18.3
+Thành phố Hồ Chí Minh,Du lịch đô thị,4,31.29,0.0,25.5,30.4,1.1
+Thành phố Hồ Chí Minh,Du lịch sinh thái,4,13.04,0.0,26.5,1.4,18.3
+Thành phố Hồ Chí Minh,Du lịch đô thị,5,32.46,0.0,25.3,32.4,1.1
+Thành phố Hồ Chí Minh,Du lịch văn hóa,5,32.49,0.0,25.1,33.7,1.0
+Thành phố Hồ Chí Minh,Du lịch sinh thái,5,13.36,0.0,26.3,1.1,15.5
+Thành phố Hồ Chí Minh,Du lịch núi,5,13.36,0.0,25.7,1.1,15.5
+Thành phố Hồ Chí Minh,Du lịch văn hóa,6,35.09,0.01,25.0,38.3,0.8
+Thành phố Hồ Chí Minh,Du lịch sinh thái,6,13.91,0.01,26.2,1.1,11.5
+Thành phố Hồ Chí Minh,Du lịch đô thị,6,35.25,0.01,25.2,37.2,0.9
+Thành phố Hồ Chí Minh,Du lịch núi,6,13.91,0.01,25.6,1.1,11.5
+Thành phố Hồ Chí Minh,Du lịch đô thị,7,31.91,0.51,26.3,37.5,0.9
+Thành phố Hồ Chí Minh,Du lịch sinh thái,7,13.82,0.54,27.2,1.4,13.5
+Thành phố Hồ Chí Minh,Du lịch văn hóa,7,31.75,0.5,26.2,37.3,0.8
+Thành phố Hồ Chí Minh,Du lịch núi,7,13.82,0.54,26.6,1.4,13.5
+Thành phố Hồ Chí Minh,Du lịch núi,8,13.87,2.01,27.5,1.4,22.6
+Thành phố Hồ Chí Minh,Du lịch văn hóa,8,27.4,1.95,27.5,23.8,1.1
+Thành phố Hồ Chí Minh,Du lịch sinh thái,8,13.87,2.01,28.1,1.4,22.6
+Thành phố Hồ Chí Minh,Du lịch đô thị,8,27.83,1.97,27.6,24.1,1.4
+Thành phố Hồ Chí Minh,Du lịch sinh thái,9,14.17,3.98,29.0,0.9,30.7
+Thành phố Hồ Chí Minh,Du lịch núi,9,14.17,3.98,28.4,0.9,30.7
+Thành phố Hồ Chí Minh,Du lịch đô thị,9,24.64,3.95,29.1,13.5,2.6
+Thành phố Hồ Chí Minh,Du lịch văn hóa,9,24.11,3.92,28.9,12.7,2.3
+Thành phố Hồ Chí Minh,Du lịch văn hóa,10,22.6,5.8,30.2,8.7,6.2
+Thành phố Hồ Chí Minh,Du lịch đô thị,10,23.14,5.81,30.4,9.2,6.6
+Thành phố Hồ Chí Minh,Du lịch sinh thái,10,14.78,5.91,29.8,0.9,35.8
+Thành phố Hồ Chí Minh,Du lịch núi,10,14.78,5.91,29.2,0.9,35.8
+Thành phố Hồ Chí Minh,Du lịch văn hóa,11,21.81,7.19,31.2,7.7,9.1
+Thành phố Hồ Chí Minh,Du lịch sinh thái,11,15.49,7.34,30.3,0.9,42.1
+Thành phố Hồ Chí Minh,Du lịch núi,11,15.49,7.34,29.7,0.9,42.1
+Thành phố Hồ Chí Minh,Du lịch đô thị,11,22.39,7.2,31.4,8.3,9.7
+Thành phố Hồ Chí Minh,Du lịch văn hóa,12,21.38,7.63,31.9,6.0,10.7
+Thành phố Hồ Chí Minh,Du lịch đô thị,12,21.99,7.63,32.0,6.3,11.2
+Thành phố Hồ Chí Minh,Du lịch núi,12,16.02,8.06,29.8,1.4,49.6
+Thành phố Hồ Chí Minh,Du lịch sinh thái,12,16.02,8.06,30.4,1.4,49.6
+Thành phố Hồ Chí Minh,Du lịch đô thị,13,21.81,6.92,32.2,7.2,15.5
+Thành phố Hồ Chí Minh,Du lịch văn hóa,13,21.2,6.94,32.1,6.9,14.8
+Thành phố Hồ Chí Minh,Du lịch sinh thái,13,16.18,7.8,30.6,2.0,53.3
+Thành phố Hồ Chí Minh,Du lịch núi,13,16.18,7.8,30.0,2.0,53.3
+Thành phố Hồ Chí Minh,Du lịch núi,14,15.97,6.8,29.7,2.6,58.7
+Thành phố Hồ Chí Minh,Du lịch văn hóa,14,21.19,5.57,32.0,7.3,13.7
+Thành phố Hồ Chí Minh,Du lịch đô thị,14,21.83,5.54,32.1,7.4,15.2
+Thành phố Hồ Chí Minh,Du lịch sinh thái,14,15.97,6.8,30.3,2.6,58.7
+Thành phố Hồ Chí Minh,Du lịch sinh thái,15,15.32,5.23,29.9,1.4,59.3
+Thành phố Hồ Chí Minh,Du lịch văn hóa,15,21.15,4.07,31.6,8.0,12.3
+Thành phố Hồ Chí Minh,Du lịch đô thị,15,21.78,4.06,31.7,8.6,12.9
+Thành phố Hồ Chí Minh,Du lịch núi,15,15.32,5.23,29.3,1.4,59.3
+Thành phố Hồ Chí Minh,Du lịch văn hóa,16,21.27,2.59,30.8,8.6,11.9
+Thành phố Hồ Chí Minh,Du lịch đô thị,16,21.84,2.59,30.9,9.5,12.9
+Thành phố Hồ Chí Minh,Du lịch sinh thái,16,14.5,3.3,29.3,1.1,56.2
+Thành phố Hồ Chí Minh,Du lịch núi,16,14.5,3.3,28.7,1.1,56.2
+Thành phố Hồ Chí Minh,Du lịch văn hóa,17,22.48,1.25,29.7,8.4,10.0
+Thành phố Hồ Chí Minh,Du lịch đô thị,17,22.89,1.26,29.7,8.9,10.6
+Thành phố Hồ Chí Minh,Du lịch núi,17,13.69,1.47,28.0,0.6,45.8
+Thành phố Hồ Chí Minh,Du lịch sinh thái,17,13.69,1.47,28.6,0.6,45.8
+Thành phố Hồ Chí Minh,Du lịch văn hóa,18,26.2,0.26,28.4,17.3,3.8
+Thành phố Hồ Chí Minh,Du lịch sinh thái,18,13.17,0.28,27.9,0.3,37.0
+Thành phố Hồ Chí Minh,Du lịch đô thị,18,26.26,0.27,28.4,17.2,3.7
+Thành phố Hồ Chí Minh,Du lịch núi,18,13.17,0.28,27.3,0.3,37.0
+Thành phố Hồ Chí Minh,Du lịch núi,19,14.12,0.0,27.5,0.9,28.4
+Thành phố Hồ Chí Minh,Du lịch sinh thái,19,14.12,0.0,28.1,0.9,28.4
+Thành phố Hồ Chí Minh,Du lịch văn hóa,19,31.11,0.0,27.9,31.2,1.5
+Thành phố Hồ Chí Minh,Du lịch đô thị,19,30.92,0.0,28.0,30.4,1.1
+Thành phố Hồ Chí Minh,Du lịch văn hóa,20,31.79,0.0,27.4,33.4,2.5
+Thành phố Hồ Chí Minh,Du lịch sinh thái,20,13.64,0.0,27.9,0.9,31.2
+Thành phố Hồ Chí Minh,Du lịch núi,20,13.64,0.0,27.3,0.9,31.2
+Thành phố Hồ Chí Minh,Du lịch đô thị,20,31.51,0.0,27.4,32.4,2.3
+Thành phố Hồ Chí Minh,Du lịch sinh thái,21,13.36,0.0,27.7,0.9,31.8
+Thành phố Hồ Chí Minh,Du lịch văn hóa,21,32.23,0.0,27.0,34.8,1.9
+Thành phố Hồ Chí Minh,Du lịch đô thị,21,32.03,0.0,27.1,34.1,2.0
+Thành phố Hồ Chí Minh,Du lịch núi,21,13.36,0.0,27.1,0.9,31.8
+Thành phố Hồ Chí Minh,Du lịch đô thị,22,32.86,0.0,26.8,34.7,1.1
+Thành phố Hồ Chí Minh,Du lịch núi,22,13.26,0.0,26.9,1.1,28.9
+Thành phố Hồ Chí Minh,Du lịch văn hóa,22,32.94,0.0,26.7,35.2,1.5
+Thành phố Hồ Chí Minh,Du lịch sinh thái,22,13.26,0.0,27.5,1.1,28.9
+Thành phố Hồ Chí Minh,Du lịch đô thị,23,32.62,0.0,26.5,33.2,1.1
+Thành phố Hồ Chí Minh,Du lịch núi,23,13.09,0.0,26.7,1.1,23.8
+Thành phố Hồ Chí Minh,Du lịch văn hóa,23,32.68,0.0,26.4,34.2,1.2
+Thành phố Hồ Chí Minh,Du lịch sinh thái,23,13.09,0.0,27.3,1.1,23.8
+Tuyên Quang,Du lịch núi,0,25.42,0.0,16.3,19.8,2.3
+Tuyên Quang,Du lịch văn hóa,0,24.11,0.0,16.8,19.8,1.6
+Tuyên Quang,Du lịch văn hóa,1,24.08,0.0,16.9,20.6,1.7
+Tuyên Quang,Du lịch núi,1,25.34,0.0,16.3,19.5,2.3
+Tuyên Quang,Du lịch núi,2,25.0,0.0,16.0,19.8,3.7
+Tuyên Quang,Du lịch văn hóa,2,23.85,0.0,16.6,19.8,2.9
+Tuyên Quang,Du lịch văn hóa,3,23.25,0.0,16.4,19.8,1.7
+Tuyên Quang,Du lịch núi,3,24.5,0.0,15.9,20.1,2.0
+Tuyên Quang,Du lịch văn hóa,4,22.61,0.0,16.2,18.6,1.4
+Tuyên Quang,Du lịch núi,4,23.88,0.0,15.7,20.3,2.3
+Tuyên Quang,Du lịch văn hóa,5,22.01,0.0,16.1,16.9,2.1
+Tuyên Quang,Du lịch núi,5,23.31,0.0,15.5,18.3,3.4
+Tuyên Quang,Du lịch văn hóa,6,21.49,0.02,16.1,16.6,2.3
+Tuyên Quang,Du lịch núi,6,22.79,0.02,15.5,16.9,3.2
+Tuyên Quang,Du lịch văn hóa,7,17.85,0.38,17.1,12.3,2.3
+Tuyên Quang,Du lịch núi,7,18.6,0.37,16.4,14.9,3.2
+Tuyên Quang,Du lịch núi,8,16.46,1.31,17.3,11.5,3.7
+Tuyên Quang,Du lịch văn hóa,8,15.98,1.33,18.1,9.5,2.7
+Tuyên Quang,Du lịch văn hóa,9,14.19,2.64,19.4,7.2,4.6
+Tuyên Quang,Du lịch núi,9,14.57,2.61,18.4,8.0,6.0
+Tuyên Quang,Du lịch văn hóa,10,13.49,4.06,20.7,6.3,8.9
+Tuyên Quang,Du lịch núi,10,14.0,4.02,19.4,6.3,8.6
+Tuyên Quang,Du lịch văn hóa,11,13.12,5.05,21.5,6.9,12.0
+Tuyên Quang,Du lịch núi,11,13.71,4.97,20.1,6.0,12.3
+Tuyên Quang,Du lịch núi,12,13.56,5.39,20.6,7.2,14.6
+Tuyên Quang,Du lịch văn hóa,12,12.88,5.5,22.1,6.0,14.8
+Tuyên Quang,Du lịch núi,13,13.68,5.34,21.0,6.6,15.8
+Tuyên Quang,Du lịch văn hóa,13,12.85,5.44,22.5,5.7,17.2
+Tuyên Quang,Du lịch văn hóa,14,13.05,4.87,22.1,5.2,16.8
+Tuyên Quang,Du lịch núi,14,13.86,4.8,20.7,6.3,16.9
+Tuyên Quang,Du lịch văn hóa,15,13.36,3.96,22.0,6.3,16.2
+Tuyên Quang,Du lịch núi,15,14.14,3.92,20.6,6.9,12.3
+Tuyên Quang,Du lịch núi,16,14.56,2.63,20.1,7.4,10.3
+Tuyên Quang,Du lịch văn hóa,16,13.81,2.63,21.4,6.6,13.8
+Tuyên Quang,Du lịch văn hóa,17,14.59,1.35,20.4,8.0,11.9
+Tuyên Quang,Du lịch núi,17,15.31,1.35,19.2,8.9,8.9
+Tuyên Quang,Du lịch văn hóa,18,15.88,0.41,19.0,9.2,5.0
+Tuyên Quang,Du lịch núi,18,16.68,0.41,18.0,9.7,3.7
+Tuyên Quang,Du lịch văn hóa,19,20.47,0.03,18.3,12.9,1.9
+Tuyên Quang,Du lịch núi,19,20.97,0.03,17.5,13.8,2.6
+Tuyên Quang,Du lịch văn hóa,20,21.57,0.0,17.8,14.3,0.7
+Tuyên Quang,Du lịch núi,20,22.35,0.0,17.1,16.0,1.1
+Tuyên Quang,Du lịch văn hóa,21,22.39,0.0,17.5,15.8,1.0
+Tuyên Quang,Du lịch núi,21,23.41,0.0,16.8,16.9,2.0
+Tuyên Quang,Du lịch văn hóa,22,23.22,0.0,17.2,17.8,1.1
+Tuyên Quang,Du lịch núi,22,24.45,0.0,16.6,18.6,2.3
+Tuyên Quang,Du lịch văn hóa,23,23.8,0.0,17.0,19.5,1.3
+Tuyên Quang,Du lịch núi,23,25.1,0.0,16.4,19.2,1.7
+Đà Lạt,Du lịch núi,0,7.22,0.0,12.6,0.0,5.0
+Đà Lạt,Du lịch sinh thái,0,12.27,0.0,16.4,1.4,9.9
+Đà Lạt,Du lịch đô thị,0,12.27,0.0,16.3,1.4,11.5
+Đà Lạt,Du lịch văn hóa,0,11.99,0.0,17.0,1.4,10.3
+Đà Lạt,Du lịch sinh thái,1,11.8,0.0,16.2,1.4,10.2
+Đà Lạt,Du lịch văn hóa,1,11.51,0.0,16.9,1.4,10.8
+Đà Lạt,Du lịch đô thị,1,11.8,0.0,16.2,1.4,11.5
+Đà Lạt,Du lịch núi,1,6.55,0.0,12.6,0.0,5.0
+Đà Lạt,Du lịch đô thị,2,11.26,0.0,15.9,1.4,12.6
+Đà Lạt,Du lịch sinh thái,2,11.26,0.0,16.0,1.4,10.6
+Đà Lạt,Du lịch núi,2,5.8,0.0,12.3,0.0,0.0
+Đà Lạt,Du lịch văn hóa,2,10.97,0.0,16.5,1.4,10.6
+Đà Lạt,Du lịch đô thị,3,10.73,0.0,15.8,0.9,12.3
+Đà Lạt,Du lịch văn hóa,3,10.43,0.0,16.4,0.8,9.8
+Đà Lạt,Du lịch sinh thái,3,10.73,0.0,15.8,0.9,10.3
+Đà Lạt,Du lịch núi,3,5.21,0.0,12.2,0.0,0.0
+Đà Lạt,Du lịch sinh thái,4,10.22,0.0,15.7,0.3,9.6
+Đà Lạt,Du lịch văn hóa,4,9.93,0.0,16.2,0.3,8.9
+Đà Lạt,Du lịch đô thị,4,10.22,0.0,15.7,0.3,11.5
+Đà Lạt,Du lịch núi,4,4.77,0.0,12.1,0.0,0.0
+Đà Lạt,Du lịch núi,5,4.49,0.0,12.2,0.0,0.0
+Đà Lạt,Du lịch văn hóa,5,9.58,0.0,16.1,0.3,11.4
+Đà Lạt,Du lịch sinh thái,5,9.87,0.0,15.5,0.3,10.8
+Đà Lạt,Du lịch đô thị,5,9.87,0.0,15.5,0.3,12.9
+Đà Lạt,Du lịch đô thị,6,9.78,0.03,15.6,0.3,13.5
+Đà Lạt,Du lịch sinh thái,6,9.78,0.03,15.6,0.3,11.7
+Đà Lạt,Du lịch núi,6,4.6,0.0,12.2,0.0,0.0
+Đà Lạt,Du lịch văn hóa,6,9.5,0.03,16.1,0.3,12.7
+Đà Lạt,Du lịch sinh thái,7,9.3,0.64,17.6,0.6,14.3
+Đà Lạt,Du lịch văn hóa,7,9.02,0.62,18.2,0.5,14.6
+Đà Lạt,Du lịch đô thị,7,9.3,0.64,17.7,0.6,15.8
+Đà Lạt,Du lịch núi,7,4.07,0.4,13.8,0.0,10.0
+Đà Lạt,Du lịch sinh thái,8,7.95,2.18,19.9,0.6,16.0
+Đà Lạt,Du lịch núi,8,4.02,1.77,15.7,0.0,15.0
+Đà Lạt,Du lịch văn hóa,8,7.74,2.16,20.5,0.5,15.7
+Đà Lạt,Du lịch đô thị,8,7.95,2.18,20.0,0.6,20.3
+Đà Lạt,Du lịch sinh thái,9,7.35,4.14,21.7,0.3,22.2
+Đà Lạt,Du lịch núi,9,3.82,3.65,17.5,0.0,15.0
+Đà Lạt,Du lịch văn hóa,9,7.16,4.11,22.3,0.3,21.7
+Đà Lạt,Du lịch đô thị,9,7.35,4.14,21.8,0.3,28.7
+Đà Lạt,Du lịch đô thị,10,7.01,6.04,23.0,0.6,32.1
+Đà Lạt,Du lịch văn hóa,10,6.83,6.0,23.5,0.5,25.2
+Đà Lạt,Du lịch núi,10,3.63,5.37,18.8,0.0,25.0
+Đà Lạt,Du lịch sinh thái,10,7.01,6.04,22.9,0.6,25.4
+Đà Lạt,Du lịch đô thị,11,6.82,7.47,23.7,0.6,34.4
+Đà Lạt,Du lịch núi,11,3.46,6.45,19.6,0.0,30.0
+Đà Lạt,Du lịch sinh thái,11,6.82,7.47,23.6,0.6,27.4
+Đà Lạt,Du lịch văn hóa,11,6.64,7.42,24.2,0.5,26.6
+Đà Lạt,Du lịch sinh thái,12,6.8,7.73,23.8,0.3,28.7
+Đà Lạt,Du lịch đô thị,12,6.8,7.73,23.8,0.3,36.1
+Đà Lạt,Du lịch núi,12,3.33,6.22,20.1,0.0,30.0
+Đà Lạt,Du lịch văn hóa,12,6.61,7.66,24.4,0.3,30.1
+Đà Lạt,Du lịch sinh thái,13,6.91,6.91,23.6,0.3,31.2
+Đà Lạt,Du lịch đô thị,13,6.91,6.91,23.6,0.3,39.8
+Đà Lạt,Du lịch văn hóa,13,6.72,6.84,24.3,0.3,31.4
+Đà Lạt,Du lịch núi,13,3.39,5.09,19.8,0.0,30.0
+Đà Lạt,Du lịch núi,14,3.53,3.81,19.1,0.0,15.0
+Đà Lạt,Du lịch văn hóa,14,6.92,5.45,23.7,0.3,26.0
+Đà Lạt,Du lịch sinh thái,14,7.11,5.49,23.1,0.3,25.1
+Đà Lạt,Du lịch đô thị,14,7.11,5.49,23.1,0.3,32.4
+Đà Lạt,Du lịch văn hóa,15,7.22,3.83,23.2,0.3,22.0
+Đà Lạt,Du lịch sinh thái,15,7.42,3.87,22.5,0.3,20.6
+Đà Lạt,Du lịch đô thị,15,7.42,3.87,22.5,0.3,26.4
+Đà Lạt,Du lịch núi,15,3.74,2.57,18.3,0.0,15.0
+Đà Lạt,Du lịch đô thị,16,7.74,2.3,21.5,0.3,21.2
+Đà Lạt,Du lịch sinh thái,16,7.74,2.3,21.6,0.3,16.9
+Đà Lạt,Du lịch văn hóa,16,7.54,2.28,22.3,0.3,16.5
+Đà Lạt,Du lịch núi,16,3.98,1.56,17.4,0.0,5.0
+Đà Lạt,Du lịch văn hóa,17,8.1,1.02,21.1,0.3,10.8
+Đà Lạt,Du lịch đô thị,17,8.28,1.05,20.3,0.3,11.7
+Đà Lạt,Du lịch sinh thái,17,8.28,1.05,20.4,0.3,9.7
+Đà Lạt,Du lịch núi,17,4.88,0.56,15.8,0.0,5.0
+Đà Lạt,Du lịch sinh thái,18,9.19,0.2,18.8,0.3,5.9
+Đà Lạt,Du lịch văn hóa,18,9.0,0.19,19.5,0.3,5.4
+Đà Lạt,Du lịch núi,18,5.68,0.02,14.2,0.0,0.0
+Đà Lạt,Du lịch đô thị,18,9.19,0.2,18.8,0.3,8.0
+Đà Lạt,Du lịch đô thị,19,11.59,0.0,18.0,0.9,8.0
+Đà Lạt,Du lịch núi,19,7.67,0.0,14.0,0.0,5.0
+Đà Lạt,Du lịch văn hóa,19,11.37,0.0,18.8,0.8,6.2
+Đà Lạt,Du lịch sinh thái,19,11.59,0.0,18.1,0.9,6.5
+Đà Lạt,Du lịch núi,20,7.8,0.0,13.5,0.0,10.0
+Đà Lạt,Du lịch sinh thái,20,11.9,0.0,17.5,1.1,5.9
+Đà Lạt,Du lịch đô thị,20,11.9,0.0,17.4,1.1,7.2
+Đà Lạt,Du lịch văn hóa,20,11.68,0.0,18.2,1.1,6.2
+Đà Lạt,Du lịch văn hóa,21,11.86,0.0,17.8,1.4,6.8
+Đà Lạt,Du lịch đô thị,21,12.09,0.0,17.1,1.4,8.6
+Đà Lạt,Du lịch núi,21,7.83,0.0,13.2,0.0,10.0
+Đà Lạt,Du lịch sinh thái,21,12.09,0.0,17.1,1.4,6.9
+Đà Lạt,Du lịch đô thị,22,12.42,0.0,16.8,2.0,9.7
+Đà Lạt,Du lịch sinh thái,22,12.42,0.0,16.9,2.0,8.6
+Đà Lạt,Du lịch văn hóa,22,12.17,0.0,17.5,1.9,9.2
+Đà Lạt,Du lịch núi,22,7.9,0.0,12.9,0.0,5.0
+Đà Lạt,Du lịch núi,23,7.69,0.0,12.8,0.0,10.0
+Đà Lạt,Du lịch đô thị,23,12.52,0.0,16.6,1.4,10.9
+Đà Lạt,Du lịch văn hóa,23,12.26,0.0,17.2,1.4,9.8
+Đà Lạt,Du lịch sinh thái,23,12.52,0.0,16.6,1.4,9.3
+Đà Nẵng,Du lịch văn hóa,0,15.15,0.0,25.6,3.9,3.3
+Đà Nẵng,Du lịch núi,0,21.06,0.0,21.0,15.6,4.4
+Đà Nẵng,Du lịch sinh thái,0,10.8,0.0,24.8,0.0,5.0
+Đà Nẵng,Du lịch đô thị,0,15.12,0.0,25.7,3.4,2.6
+Đà Nẵng,Du lịch núi,1,21.23,0.0,21.0,16.0,3.9
+Đà Nẵng,Du lịch sinh thái,1,10.93,0.0,24.8,0.0,5.0
+Đà Nẵng,Du lịch đô thị,1,15.47,0.0,25.7,4.6,1.7
+Đà Nẵng,Du lịch văn hóa,1,15.41,0.0,25.6,4.6,2.6
+Đà Nẵng,Du lịch đô thị,2,15.93,0.0,25.4,4.6,2.0
+Đà Nẵng,Du lịch núi,2,21.34,0.0,20.8,15.4,3.5
+Đà Nẵng,Du lịch văn hóa,2,15.78,0.0,25.3,4.4,1.8
+Đà Nẵng,Du lịch sinh thái,2,11.13,0.0,24.6,0.0,0.0
+Đà Nẵng,Du lịch sinh thái,3,11.1,0.0,24.5,0.0,0.0
+Đà Nẵng,Du lịch núi,3,21.51,0.0,20.6,15.7,4.8
+Đà Nẵng,Du lịch đô thị,3,16.51,0.0,25.2,6.0,3.4
+Đà Nẵng,Du lịch văn hóa,3,16.27,0.0,25.1,5.7,3.6
+Đà Nẵng,Du lịch văn hóa,4,16.81,0.0,24.9,7.2,4.1
+Đà Nẵng,Du lịch núi,4,21.61,0.0,20.4,16.1,5.0
+Đà Nẵng,Du lịch đô thị,4,17.13,0.0,25.1,7.2,3.4
+Đà Nẵng,Du lịch sinh thái,4,11.29,0.0,24.4,5.0,10.0
+Đà Nẵng,Du lịch núi,5,21.8,0.0,20.3,16.5,4.4
+Đà Nẵng,Du lịch đô thị,5,17.73,0.0,24.9,8.0,3.2
+Đà Nẵng,Du lịch văn hóa,5,17.35,0.0,24.8,7.7,3.9
+Đà Nẵng,Du lịch sinh thái,5,11.69,0.0,24.3,5.0,5.0
+Đà Nẵng,Du lịch đô thị,6,18.72,0.03,25.0,10.0,4.6
+Đà Nẵng,Du lịch núi,6,22.41,0.03,20.4,17.6,5.4
+Đà Nẵng,Du lịch văn hóa,6,18.28,0.03,24.9,9.5,4.9
+Đà Nẵng,Du lịch sinh thái,6,12.55,0.0,24.3,5.0,5.0
+Đà Nẵng,Du lịch văn hóa,7,18.26,0.53,25.8,9.3,3.3
+Đà Nẵng,Du lịch sinh thái,7,11.92,0.22,24.9,0.0,5.0
+Đà Nẵng,Du lịch núi,7,21.52,0.56,21.6,15.7,5.2
+Đà Nẵng,Du lịch đô thị,7,18.89,0.56,26.0,10.3,3.2
+Đà Nẵng,Du lịch núi,8,20.33,1.86,23.0,13.0,5.2
+Đà Nẵng,Du lịch đô thị,8,19.79,1.89,27.4,12.0,4.3
+Đà Nẵng,Du lịch văn hóa,8,19.09,1.82,27.1,11.1,4.4
+Đà Nẵng,Du lịch sinh thái,8,13.73,1.27,25.7,5.0,5.0
+Đà Nẵng,Du lịch đô thị,9,19.8,3.51,28.7,11.5,4.3
+Đà Nẵng,Du lịch sinh thái,9,14.19,2.65,26.6,5.0,5.0
+Đà Nẵng,Du lịch núi,9,18.9,3.47,24.3,10.5,6.2
+Đà Nẵng,Du lịch văn hóa,9,19.04,3.42,28.5,10.5,4.4
+Đà Nẵng,Du lịch đô thị,10,20.37,5.12,29.8,10.6,8.0
+Đà Nẵng,Du lịch núi,10,18.55,5.1,25.5,9.2,9.6
+Đà Nẵng,Du lịch văn hóa,10,19.6,5.0,29.6,9.8,7.7
+Đà Nẵng,Du lịch sinh thái,10,15.38,3.99,27.4,5.0,7.5
+Đà Nẵng,Du lịch núi,11,18.97,6.34,26.2,9.1,13.2
+Đà Nẵng,Du lịch đô thị,11,21.4,6.42,30.6,10.9,12.6
+Đà Nẵng,Du lịch văn hóa,11,20.61,6.27,30.3,10.0,12.1
+Đà Nẵng,Du lịch sinh thái,11,17.0,5.02,28.0,5.0,7.5
+Đà Nẵng,Du lịch văn hóa,12,21.03,6.81,30.5,11.1,18.8
+Đà Nẵng,Du lịch sinh thái,12,17.64,5.4,28.2,5.0,2.5
+Đà Nẵng,Du lịch núi,12,19.2,6.84,26.5,9.6,16.6
+Đà Nẵng,Du lịch đô thị,12,21.82,6.97,30.8,12.0,19.8
+Đà Nẵng,Du lịch văn hóa,13,20.51,6.61,30.4,11.1,24.4
+Đà Nẵng,Du lịch sinh thái,13,16.35,5.19,27.9,5.0,5.0
+Đà Nẵng,Du lịch đô thị,13,21.28,6.79,30.6,12.0,26.4
+Đà Nẵng,Du lịch núi,13,18.98,6.55,26.4,9.5,18.7
+Đà Nẵng,Du lịch núi,14,18.24,5.56,25.9,7.3,16.7
+Đà Nẵng,Du lịch văn hóa,14,19.17,5.7,29.9,8.2,21.1
+Đà Nẵng,Du lịch sinh thái,14,15.04,4.45,27.7,0.0,5.0
+Đà Nẵng,Du lịch đô thị,14,19.83,5.86,30.1,9.2,23.2
+Đà Nẵng,Du lịch núi,15,17.26,4.22,25.3,4.5,14.2
+Đà Nẵng,Du lịch đô thị,15,18.08,4.43,29.6,4.6,20.1
+Đà Nẵng,Du lịch văn hóa,15,17.56,4.29,29.4,4.1,18.3
+Đà Nẵng,Du lịch sinh thái,15,13.87,3.1,27.5,0.0,10.0
+Đà Nẵng,Du lịch sinh thái,16,12.57,1.65,27.0,0.0,7.5
+Đà Nẵng,Du lịch núi,16,16.44,2.61,24.6,3.2,9.3
+Đà Nẵng,Du lịch đô thị,16,16.63,2.7,29.0,2.9,11.7
+Đà Nẵng,Du lịch văn hóa,16,16.22,2.6,28.8,2.6,11.1
+Đà Nẵng,Du lịch văn hóa,17,15.35,1.13,28.1,2.3,9.0
+Đà Nẵng,Du lịch sinh thái,17,11.67,0.47,26.4,0.0,5.0
+Đà Nẵng,Du lịch núi,17,16.05,1.14,23.8,3.4,7.2
+Đà Nẵng,Du lịch đô thị,17,15.68,1.2,28.3,2.6,8.9
+Đà Nẵng,Du lịch núi,18,16.47,0.22,22.8,3.2,3.8
+Đà Nẵng,Du lịch đô thị,18,15.06,0.23,27.5,1.4,5.4
+Đà Nẵng,Du lịch sinh thái,18,10.87,0.0,26.0,0.0,10.0
+Đà Nẵng,Du lịch văn hóa,18,14.83,0.2,27.3,1.3,5.4
+Đà Nẵng,Du lịch đô thị,19,14.98,0.0,27.3,0.6,3.7
+Đà Nẵng,Du lịch văn hóa,19,14.79,0.0,27.1,0.5,4.1
+Đà Nẵng,Du lịch sinh thái,19,9.84,0.0,26.0,0.0,10.0
+Đà Nẵng,Du lịch núi,19,17.81,0.0,22.5,4.8,3.2
+Đà Nẵng,Du lịch đô thị,20,14.9,0.0,27.0,0.9,4.9
+Đà Nẵng,Du lịch văn hóa,20,14.81,0.0,26.8,1.3,5.7
+Đà Nẵng,Du lịch núi,20,18.81,0.0,22.1,7.8,4.0
+Đà Nẵng,Du lịch sinh thái,20,10.26,0.0,25.7,0.0,10.0
+Đà Nẵng,Du lịch đô thị,21,14.85,0.0,26.7,1.7,4.6
+Đà Nẵng,Du lịch văn hóa,21,14.85,0.0,26.5,2.1,5.1
+Đà Nẵng,Du lịch sinh thái,21,10.36,0.0,25.5,0.0,5.0
+Đà Nẵng,Du lịch núi,21,19.51,0.0,21.8,10.2,4.1
+Đà Nẵng,Du lịch núi,22,20.25,0.0,21.5,13.3,4.8
+Đà Nẵng,Du lịch đô thị,22,14.93,0.0,26.4,2.0,4.9
+Đà Nẵng,Du lịch văn hóa,22,15.01,0.0,26.2,2.6,5.4
+Đà Nẵng,Du lịch sinh thái,22,10.64,0.0,25.3,0.0,7.5
+Đà Nẵng,Du lịch sinh thái,23,10.72,0.0,25.1,0.0,7.5
+Đà Nẵng,Du lịch núi,23,20.86,0.0,21.3,15.3,4.0
+Đà Nẵng,Du lịch văn hóa,23,15.13,0.0,25.9,3.1,3.6
+Đà Nẵng,Du lịch đô thị,23,15.03,0.0,26.1,2.6,2.6
+Đắk Lắk,Du lịch sinh thái,0,15.0,0.0,22.8,6.7,4.6
+Đắk Lắk,Du lịch văn hóa,0,12.67,0.0,22.9,3.7,16.6
+Đắk Lắk,Du lịch sinh thái,1,14.63,0.0,22.6,5.4,3.6
+Đắk Lắk,Du lịch văn hóa,1,12.27,0.0,22.7,3.2,14.6
+Đắk Lắk,Du lịch sinh thái,2,14.24,0.0,22.4,5.1,4.6
+Đắk Lắk,Du lịch văn hóa,2,11.99,0.0,22.5,3.2,14.6
+Đắk Lắk,Du lịch sinh thái,3,13.81,0.0,22.2,4.6,4.4
+Đắk Lắk,Du lịch văn hóa,3,11.85,0.0,22.3,3.4,8.6
+Đắk Lắk,Du lịch văn hóa,4,11.82,0.0,22.1,3.4,7.4
+Đắk Lắk,Du lịch sinh thái,4,13.44,0.0,22.0,4.1,4.4
+Đắk Lắk,Du lịch văn hóa,5,11.89,0.0,22.0,3.4,4.9
+Đắk Lắk,Du lịch sinh thái,5,13.22,0.0,21.9,3.1,5.4
+Đắk Lắk,Du lịch văn hóa,6,12.42,0.03,22.0,3.4,3.4
+Đắk Lắk,Du lịch sinh thái,6,13.43,0.03,21.9,3.1,4.4
+Đắk Lắk,Du lịch sinh thái,7,12.94,0.58,23.3,6.7,5.1
+Đắk Lắk,Du lịch văn hóa,7,12.2,0.59,23.4,6.6,2.9
+Đắk Lắk,Du lịch văn hóa,8,11.44,2.07,25.0,4.0,9.2
+Đắk Lắk,Du lịch sinh thái,8,11.67,2.02,24.8,3.9,10.0
+Đắk Lắk,Du lịch sinh thái,9,10.54,3.94,26.4,2.1,17.5
+Đắk Lắk,Du lịch văn hóa,9,10.52,4.01,26.6,2.3,20.1
+Đắk Lắk,Du lịch sinh thái,10,9.7,5.74,27.8,1.8,23.9
+Đắk Lắk,Du lịch văn hóa,10,9.88,5.87,27.9,2.3,27.5
+Đắk Lắk,Du lịch sinh thái,11,9.17,6.99,28.8,1.5,29.6
+Đắk Lắk,Du lịch văn hóa,11,9.45,7.18,28.9,2.6,28.7
+Đắk Lắk,Du lịch sinh thái,12,8.91,7.34,29.3,1.0,36.2
+Đắk Lắk,Du lịch văn hóa,12,9.21,7.75,29.5,1.4,28.7
+Đắk Lắk,Du lịch sinh thái,13,8.85,6.73,29.5,0.5,37.3
+Đắk Lắk,Du lịch văn hóa,13,9.12,7.3,29.8,1.1,28.1
+Đắk Lắk,Du lịch sinh thái,14,8.88,5.67,29.3,0.5,35.2
+Đắk Lắk,Du lịch văn hóa,14,9.09,6.11,29.5,1.1,28.7
+Đắk Lắk,Du lịch sinh thái,15,8.95,4.22,28.7,0.5,38.8
+Đắk Lắk,Du lịch văn hóa,15,9.12,4.64,29.0,0.9,25.8
+Đắk Lắk,Du lịch sinh thái,16,9.13,2.56,28.0,0.5,35.0
+Đắk Lắk,Du lịch văn hóa,16,9.29,2.93,28.2,0.9,20.9
+Đắk Lắk,Du lịch văn hóa,17,9.73,1.3,27.1,0.9,17.8
+Đắk Lắk,Du lịch sinh thái,17,9.71,1.1,26.9,0.8,29.0
+Đắk Lắk,Du lịch sinh thái,18,11.1,0.19,25.6,2.1,22.1
+Đắk Lắk,Du lịch văn hóa,18,11.01,0.24,25.7,2.3,11.7
+Đắk Lắk,Du lịch sinh thái,19,13.69,0.0,24.9,3.6,13.1
+Đắk Lắk,Du lịch văn hóa,19,13.18,0.0,25.0,4.3,10.9
+Đắk Lắk,Du lịch sinh thái,20,14.2,0.0,24.3,4.1,12.1
+Đắk Lắk,Du lịch văn hóa,20,13.45,0.0,24.3,3.7,24.6
+Đắk Lắk,Du lịch sinh thái,21,14.63,0.0,23.8,4.9,11.6
+Đắk Lắk,Du lịch văn hóa,21,13.52,0.0,23.8,4.0,23.5
+Đắk Lắk,Du lịch sinh thái,22,15.15,0.0,23.4,6.2,9.8
+Đắk Lắk,Du lịch văn hóa,22,13.54,0.0,23.4,4.3,22.9
+Đắk Lắk,Du lịch sinh thái,23,15.31,0.0,23.1,6.2,7.7
+Đắk Lắk,Du lịch văn hóa,23,13.22,0.0,23.1,4.6,20.1
+Điện Biên,Du lịch văn hóa,0,19.6,0.0,21.7,13.8,2.9
+Điện Biên,Du lịch văn hóa,1,19.42,0.0,21.7,13.8,4.9
+Điện Biên,Du lịch văn hóa,2,19.17,0.0,21.1,13.8,4.3
+Điện Biên,Du lịch văn hóa,3,18.88,0.0,20.7,13.2,6.6
+Điện Biên,Du lịch văn hóa,4,18.64,0.0,20.5,12.3,4.9
+Điện Biên,Du lịch văn hóa,5,18.52,0.0,20.2,11.7,3.7
+Điện Biên,Du lịch văn hóa,6,18.43,0.01,20.1,12.0,3.4
+Điện Biên,Du lịch văn hóa,7,17.37,0.27,21.1,12.3,2.6
+Điện Biên,Du lịch văn hóa,8,17.1,1.19,22.4,12.3,0.9
+Điện Biên,Du lịch văn hóa,9,16.03,2.57,24.2,11.7,0.6
+Điện Biên,Du lịch văn hóa,10,15.04,4.09,25.8,10.3,0.9
+Điện Biên,Du lịch văn hóa,11,14.28,5.48,27.1,9.7,0.9
+Điện Biên,Du lịch văn hóa,12,13.84,6.3,27.9,8.9,2.0
+Điện Biên,Du lịch văn hóa,13,13.71,6.27,28.4,8.0,6.6
+Điện Biên,Du lịch văn hóa,14,13.62,5.48,28.4,7.7,4.0
+Điện Biên,Du lịch văn hóa,15,13.58,4.21,28.4,7.7,3.2
+Điện Biên,Du lịch văn hóa,16,13.5,2.76,28.1,7.2,3.7
+Điện Biên,Du lịch văn hóa,17,13.61,1.49,27.1,7.4,4.3
+Điện Biên,Du lịch văn hóa,18,14.18,0.45,25.6,7.2,1.7
+Điện Biên,Du lịch văn hóa,19,18.32,0.04,25.0,11.7,1.4
+Điện Biên,Du lịch văn hóa,20,19.07,0.0,24.2,12.6,0.3
+Điện Biên,Du lịch văn hóa,21,19.41,0.0,23.4,12.9,1.1
+Điện Biên,Du lịch văn hóa,22,19.71,0.0,22.7,13.5,1.1
+Điện Biên,Du lịch văn hóa,23,19.74,0.0,22.2,13.8,2.0
+Đồng Nai,Du lịch sinh thái,0,15.18,0.0,24.0,0.9,1.7
+Đồng Nai,Du lịch sinh thái,1,15.01,0.0,24.0,0.9,1.1
+Đồng Nai,Du lịch sinh thái,2,14.75,0.0,23.7,1.4,2.6
+Đồng Nai,Du lịch sinh thái,3,14.39,0.0,23.4,1.4,2.3
+Đồng Nai,Du lịch sinh thái,4,14.05,0.0,23.1,1.4,3.4
+Đồng Nai,Du lịch sinh thái,5,13.77,0.0,22.9,1.4,1.4
+Đồng Nai,Du lịch sinh thái,6,13.76,0.01,22.9,1.4,2.3
+Đồng Nai,Du lịch sinh thái,7,14.86,0.55,24.2,5.7,0.9
+Đồng Nai,Du lịch sinh thái,8,13.26,2.03,25.7,1.4,0.6
+Đồng Nai,Du lịch sinh thái,9,11.62,3.99,27.4,0.9,1.1
+Đồng Nai,Du lịch sinh thái,10,10.93,5.84,29.0,1.1,1.4
+Đồng Nai,Du lịch sinh thái,11,10.59,7.06,30.1,0.9,4.6
+Đồng Nai,Du lịch sinh thái,12,10.4,7.53,30.9,0.6,6.3
+Đồng Nai,Du lịch sinh thái,13,10.29,6.97,31.3,0.3,11.2
+Đồng Nai,Du lịch sinh thái,14,10.4,5.68,31.0,0.3,9.2
+Đồng Nai,Du lịch sinh thái,15,10.46,4.09,30.3,0.3,14.0
+Đồng Nai,Du lịch sinh thái,16,10.58,2.5,29.3,0.0,10.6
+Đồng Nai,Du lịch sinh thái,17,10.96,1.12,28.0,0.0,10.6
+Đồng Nai,Du lịch sinh thái,18,11.74,0.22,26.6,0.0,8.9
+Đồng Nai,Du lịch sinh thái,19,14.48,0.0,26.2,1.4,5.7
+Đồng Nai,Du lịch sinh thái,20,14.75,0.0,25.6,0.6,6.9
+Đồng Nai,Du lịch sinh thái,21,14.96,0.0,25.1,0.9,5.2
+Đồng Nai,Du lịch sinh thái,22,15.21,0.0,24.7,0.6,2.6
+Đồng Nai,Du lịch sinh thái,23,15.32,0.0,24.4,0.6,2.3

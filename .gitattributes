@@ -1,0 +1,2 @@
+data/raw/OpenMeteo_Data/OPEN_METEO_HOURLY_2026.csv filter=lfs diff=lfs merge=lfs -text
+data/raw/AirQuality_Data/OpenMeteo/OpenMeteo_AirQuality_All.csv filter=lfs diff=lfs merge=lfs -text

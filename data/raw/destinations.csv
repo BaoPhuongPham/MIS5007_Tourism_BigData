@@ -1,0 +1,101 @@
+﻿destination_id,province,destination_name,coordinates,longitude,latitude,tourism_subtype,tourism_type
+1,Thành phố Hồ Chí Minh,Dinh Độc Lập (Quận 1),"10.7770, 106.6953",106.6953,10.777,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+2,Thành phố Hồ Chí Minh,Bảo tàng Chứng tích Chiến tranh (Quận 3),"10.7795, 106.6921",106.6921,10.7795,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+3,Thành phố Hồ Chí Minh,Bến Nhà Rồng - Bảo tàng Hồ Chí Minh (Quận 4),"10.7683, 106.7068",106.7068,10.7683,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+4,Thành phố Hồ Chí Minh,Landmark 81 (Quận Bình Thạnh),"10.7950, 106.7218",106.7218,10.795,Du lịch đô thị - giải trí,Du lịch đô thị
+5,Thành phố Hồ Chí Minh,Khu di tích lịch sử Địa đạo Củ Chi (Huyện Củ Chi)," 11.1432, 106.4626",106.4626,11.1432,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+6,Hà Nội,Hồ Hoàn Kiếm (Quận Hoàn Kiếm,"21.0287, 105.8524",105.8524,21.0287,Du lịch văn hóa - đô thị,Du lịch đô thị
+7,Hà Nội,Lăng Chủ tịch Hồ Chí Minh (Quận Ba Đình,"21.0368, 105.8347",105.8347,21.0368,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+8,Hà Nội,Văn Miếu – Quốc Tử Giám (Quận Đống Đa)," 21.0276, 105.8355",105.8355,21.0276,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+9,Hà Nội,Chùa Trấn Quốc (Quận Tây Hồ) ,"21.0478, 105.8368",105.8368,21.0478,Du lịch văn hóa - tâm linh,Du lịch văn hóa
+10,Hà Nội,Làng Cổ Bát Tràng (Huyện Gia Lâm) ,"20.9765, 105.9152",105.9152,20.9765,Du lịch văn hóa - làng nghề,Du lịch văn hóa
+11,Đà Nẵng,Sun World Bà Nà Hills (Huyện Hòa Vang) ,"15.9977, 107.9881",107.9881,15.9977,Du lịch núi - nghỉ dưỡng,Du lịch núi
+12,Đà Nẵng,Cầu Rồng (Quận Hải Châu / Sơn Trà) ,"16.0610, 108.2279",108.2279,16.061,Du lịch đô thị,Du lịch đô thị
+13,Đà Nẵng,Danh thắng Ngũ Hành Sơn (Quận Ngũ Hành Sơn) ,"16.0033, 108.2633",108.2633,16.0033,Du lịch núi - tâm linh,Du lịch núi
+14,Đà Nẵng,Bảo tàng Điêu khắc Chăm Đà Nẵng (Quận Hải Châu) ,"16.0606, 108.2234",108.2234,16.0606,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+15,Đà Nẵng,Đỉnh Bàn Cờ (Bán đảo Sơn Trà) ,"16.1195, 108.2736",108.2736,16.1195,Du lịch núi - sinh thái,Du lịch núi
+16,Sapa,Đỉnh Fansipan (Dãy Hoàng Liên Sơn) ,"22.3033, 103.7750",103.775,22.3033,Du lịch núi,Du lịch núi
+17,Sapa,Bản Cát Cát (Xã Hoàng Liên),"22.3267, 103.8331",103.8331,22.3267,Du lịch văn hóa - cộng đồng,Du lịch văn hóa
+18,Sapa,Nhà thờ Đá Sa Pa (Trung tâm thị xã Sa Pa),"22.3356, 103.8414",103.8414,22.3356,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+19,Sapa,Thung lũng Mường Hoa (Xã Lao Chải / Tả Van ,"22.3137, 103.8763",103.8763,22.3137,Du lịch núi - sinh thái,Du lịch núi
+20,Sapa,"Thác Bạc (Quốc lộ 4D, Sa Pa)","22.3611, 103.7744",103.7744,22.3611,Du lịch núi - sinh thái,Du lịch núi
+21,Đà Lạt,Hồ Xuân Hương (Trung tâm Đà Lạt),"11.9436, 108.4426",108.4426,11.9436,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+22,Đà Lạt,Quảng trường Lâm Viên (Phường 10),"11.9404, 108.4446",108.4446,11.9404,Du lịch đô thị,Du lịch đô thị
+23,Đà Lạt,"Khu du lịch Thác Datanla (Đèo Prenn, Phường 3) ","11.9022, 108.4494",108.4494,11.9022,Du lịch sinh thái - mạo hiểm,Du lịch sinh thái
+24,Đà Lạt,Hồ Tuyền Lâm (Phường 4),"11.9024, 108.4316",108.4316,11.9024,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+25,Hà Nội,Hoàng thành Thăng Long,"21.0352, 105.8403",105.8403,21.0352,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+26,Hà Nội,Nhà hát Lớn Hà Nội,"21.0242, 105.8576",105.8576,21.0242,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+27,Hà Nội,Bảo tàng Dân tộc học Việt Nam,"21.0402, 105.7987",105.7987,21.0402,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+28,Hà Nội,Công viên Thống Nhất,"21.0138, 105.8445",105.8445,21.0138,Du lịch đô thị,Du lịch đô thị
+29,Hà Nội,Vườn quốc gia Ba Vì,"21.078, 105.361",105.361,21.078,Du lịch núi - sinh thái,Du lịch núi
+30,Hải Phòng,Vườn quốc gia Cát Bà,"20.800, 106.998",106.998,20.8,Du lịch sinh thái - mạo hiểm,Du lịch sinh thái
+31,Hải Phòng,Bãi biển Đồ Sơn,"20.714, 106.788",106.788,20.714,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+32,Hải Phòng,Nhà hát thành phố Hải Phòng,"20.855, 106.682",106.682,20.855,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+33,Quảng Ninh,Bãi Cháy,"20.950, 107.045",107.045,20.95,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+34,Quảng Ninh,Đảo Tuần Châu,"20.924, 106.989",106.989,20.924,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+35,Quảng Ninh,Núi Yên Tử,"21.161, 106.717",106.717,21.161,Du lịch núi - tâm linh,Du lịch núi
+36,Quảng Ninh,Bảo tàng Quảng Ninh,"20.951, 107.106",107.106,20.951,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+37,Ninh Bình,Khu du lịch Tràng An,"20.251, 105.918",105.918,20.251,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+38,Ninh Bình,Tam Cốc,"20.216, 105.937",105.937,20.216,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+39,Ninh Bình,Cố đô Hoa Lư,"20.284, 105.907",105.907,20.284,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+40,Ninh Bình,Chùa Bái Đính,"20.275, 105.863",105.863,20.275,Du lịch văn hóa - tâm linh,Du lịch văn hóa
+41,Ninh Bình,Hang Múa,"20.230, 105.937",105.937,20.23,Du lịch núi - sinh thái,Du lịch núi
+42,Cao Bằng,Thác Bản Giốc,"22.856, 106.722",106.722,22.856,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+43,Cao Bằng,Khu di tích Pác Bó,"22.980, 106.051",106.051,22.98,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+44,Lạng Sơn,Động Tam Thanh,"21.855, 106.746",106.746,21.855,Du lịch núi - tâm linh,Du lịch núi
+45,Tuyên Quang,Cột cờ Lũng Cú,"23.364, 105.317",105.317,23.364,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+46,Tuyên Quang,Đèo Mã Pí Lèng,"23.240, 105.406",105.406,23.24,Du lịch núi - sinh thái,Du lịch núi
+47,Tuyên Quang,Phố cổ Đồng Văn,"23.279, 105.363",105.363,23.279,Du lịch văn hóa - cộng đồng,Du lịch văn hóa
+48,Sapa,Đèo Ô Quy Hồ,"22.353, 103.769",103.769,22.353,Du lịch núi - sinh thái,Du lịch núi
+49,Lào Cai,Ruộng bậc thang Mù Cang Chải,"21.852, 104.089",104.089,21.852,Du lịch núi - sinh thái,Du lịch núi
+50,Sơn La,Đồi chè Mộc Châu,"20.865, 104.680",104.68,20.865,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+51,Sơn La,Thác Dải Yếm,"20.793, 104.633",104.633,20.793,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+52,Điện Biên,Đồi A1,"21.384, 103.022",103.022,21.384,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+53,Thanh Hóa,Bãi biển Sầm Sơn,"19.743, 105.900",105.9,19.743,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+54,Thanh Hóa,Thành nhà Hồ,"20.078, 105.604",105.604,20.078,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+55,Nghệ An,Bãi biển Cửa Lò,"18.806, 105.723",105.723,18.806,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+56,Nghệ An,Khu di tích Kim Liên,"18.675, 105.515",105.515,18.675,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+57,Quảng Trị,Động Phong Nha,"17.592, 106.283",106.283,17.592,Du lịch sinh thái - mạo hiểm,Du lịch sinh thái
+58,Quảng Trị,Động Thiên Đường,"17.519, 106.225",106.225,17.519,Du lịch sinh thái - mạo hiểm,Du lịch sinh thái
+59,Quảng Trị,Thành cổ Quảng Trị,"16.746, 107.191",107.191,16.746,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+60,Huế,Đại Nội Huế,"16.469, 107.578",107.578,16.469,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+61,Huế,Chùa Thiên Mụ,"16.453, 107.545",107.545,16.453,Du lịch văn hóa - tâm linh,Du lịch văn hóa
+62,Huế,Lăng Khải Định,"16.398, 107.589",107.589,16.398,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+63,Huế,Lăng Minh Mạng,"16.385, 107.568",107.568,16.385,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+64,Huế,Vườn quốc gia Bạch Mã,"16.195, 107.853",107.853,16.195,Du lịch núi - sinh thái,Du lịch núi
+65,Đà Nẵng,Bãi biển Mỹ Khê,"16.059, 108.248",108.248,16.059,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+66,Đà Nẵng,Phố cổ Hội An,"15.877, 108.329",108.329,15.877,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+67,Đà Nẵng,Thánh địa Mỹ Sơn,"15.764, 108.124",108.124,15.764,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+68,Đà Nẵng,Bãi biển An Bàng,"15.915, 108.338",108.338,15.915,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+69,Quảng Ngãi,Bãi biển Mỹ Khê Quảng Ngãi,"15.151, 108.913",108.913,15.151,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+70,Quảng Ngãi,Núi Thới Lới,"15.392, 109.128",109.128,15.392,Du lịch núi - sinh thái,Du lịch núi
+71,Gia Lai,Eo Gió,"13.888, 109.288",109.288,13.888,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+72,Gia Lai,Bãi biển Kỳ Co,"13.852, 109.303",109.303,13.852,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+73,Gia Lai,Tháp Đôi Quy Nhơn,"13.783, 109.214",109.214,13.783,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+74,Đắk Lắk,Gành Đá Đĩa,"13.354, 109.293",109.293,13.354,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+75,Đắk Lắk,Bãi Xép,"13.184, 109.304",109.304,13.184,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+76,Khánh Hòa,Tháp Bà Ponagar,"12.265, 109.196",109.196,12.265,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+77,Khánh Hòa,Hòn Chồng Nha Trang,"12.273, 109.207",109.207,12.273,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+78,Khánh Hòa,Bãi biển Nha Trang,"12.238, 109.197",109.197,12.238,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+79,Khánh Hòa,Tháp Po Klong Garai,"11.614, 108.949",108.949,11.614,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+80,Lâm Đồng,Đồi cát bay Mũi Né,"10.951, 108.298",108.298,10.951,Du lịch sinh thái - mạo hiểm,Du lịch sinh thái
+81,Lâm Đồng,Bàu Trắng,"11.067, 108.422",108.422,11.067,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+82,Đà Lạt,Núi Langbiang,"12.048, 108.440",108.44,12.048,Du lịch núi - sinh thái,Du lịch núi
+83,Đà Lạt,Ga Đà Lạt,"11.941, 108.455",108.455,11.941,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+84,Đà Lạt,Thiền viện Trúc Lâm,"11.905, 108.437",108.437,11.905,Du lịch văn hóa - tâm linh,Du lịch văn hóa
+85,Đắk Lắk,Bảo tàng Thế giới Cà phê,"12.693, 108.044",108.044,12.693,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+86,Đắk Lắk,Hồ Lắk,"12.421, 108.183",108.183,12.421,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+87,Gia Lai,Biển Hồ T'Nưng,"14.057, 108.017",108.017,14.057,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+88,Quảng Ngãi,Nhà thờ gỗ Kon Tum,"14.351, 108.008",108.008,14.351,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+89,Thành phố Hồ Chí Minh,Nhà thờ Đức Bà Sài Gòn,"10.780, 106.699",106.699,10.78,Du lịch văn hóa - lịch sử,Du lịch văn hóa
+90,Thành phố Hồ Chí Minh,Chợ Bến Thành,"10.773, 106.698",106.698,10.773,Du lịch đô thị,Du lịch đô thị
+91,Thành phố Hồ Chí Minh,Phố đi bộ Nguyễn Huệ,"10.774, 106.704",106.704,10.774,Du lịch đô thị,Du lịch đô thị
+92,Thành phố Hồ Chí Minh,Bãi Sau Vũng Tàu,"10.338, 107.091",107.091,10.338,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+93,Thành phố Hồ Chí Minh,Tượng Chúa Kitô Vua Vũng Tàu,"10.326, 107.084",107.084,10.326,Du lịch núi - tâm linh,Du lịch núi
+94,Tây Ninh,Núi Bà Đen,"11.373, 106.167",106.167,11.373,Du lịch núi - tâm linh,Du lịch núi
+95,Tây Ninh,Tòa Thánh Tây Ninh,"11.291, 106.131",106.131,11.291,Du lịch văn hóa - tâm linh,Du lịch văn hóa
+96,Đồng Nai,Vườn quốc gia Cát Tiên,"11.423, 107.428",107.428,11.423,Du lịch sinh thái - mạo hiểm,Du lịch sinh thái
+97,Cần Thơ,Chợ nổi Cái Răng,"9.999, 105.746",105.746,9.999,Du lịch văn hóa - cộng đồng,Du lịch văn hóa
+98,Cần Thơ,Bến Ninh Kiều,"10.033, 105.788",105.788,10.033,Du lịch đô thị,Du lịch đô thị
+99,An Giang,Rừng tràm Trà Sư,"10.584, 105.052",105.052,10.584,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái
+100,An Giang,Bãi Sao Phú Quốc,"10.058, 104.038",104.038,10.058,Du lịch sinh thái - nghỉ dưỡng,Du lịch sinh thái

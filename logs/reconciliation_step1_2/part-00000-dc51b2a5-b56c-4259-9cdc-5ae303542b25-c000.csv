@@ -1,0 +1,9 @@
+quarantine_rows,reconciliation_check,source_table,total_input_rows,valid_rows
+0,PASS,destinations,100,100
+0,PASS,openaq_station,485,485
+0,PASS,openaq_sensor,1481,1481
+65399,PASS,openaq_measurement,65399,0
+157920,PASS,openmeteo_airquality,837600,679680
+0,PASS,openmeteo_weather_daily,34900,34900
+0,PASS,openmeteo_weather_hourly,837600,837600
+0,PASS,gdacs_vietnam,1,1

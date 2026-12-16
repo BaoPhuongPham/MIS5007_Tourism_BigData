@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="vi" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xem điều kiện tham quan theo ngày và theo giờ tại các điểm du lịch Việt Nam.">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#16382f">
+  <title>Điểm đến &amp; môi trường · MIS5007</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Đến nội dung</a>
+  <header class="masthead"><div class="wrap header-inner">
+    <strong><span class="atlas-mark" aria-hidden="true">↗</span> Bản đồ du lịch Việt Nam</strong>
+    <nav aria-label="Điều hướng dashboard">
+      <a href="#overview">Bản đồ</a><a href="#weather">Thời tiết</a>
+      <a href="#disasters">Thiên tai</a><a href="#ranking">Đề xuất</a>
+    </nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title" data-enter>
+      <div class="hero-copy">
+        <h1 id="hero-title">Điểm đến <em>&amp; môi trường</em></h1>
+        <p>So sánh <span id="catalog-count"></span> điểm du lịch Việt Nam theo ngày và tìm khung giờ phù hợp để tham quan.</p>
+        <div class="hero-actions">
+          <a class="pill filled" href="#weather">Xem thời tiết theo giờ <span aria-hidden="true">↓</span></a>
+          <a class="pill" href="#ranking">Xem xếp hạng <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="filters" role="group" aria-label="Bộ lọc dashboard">
+        <label>Ngày phân tích<input id="date" type="date"></label>
+        <label>Khu vực<select id="province"><option value="">Tất cả khu vực</option></select></label>
+        <label>Loại hình<select id="type"><option value="">Tất cả loại hình</option></select></label>
+        <button type="button" id="reset">Đặt lại bộ lọc</button>
+      </div>
+      <div class="day-panel" aria-labelledby="day-heading">
+        <div class="day-header">
+          <p id="day-heading">Điều kiện trong ngày</p>
+          <span id="selected-day"></span>
+        </div>
+        <div class="metrics" aria-live="polite">
+          <article><strong id="count">—</strong><span>Điểm có phân tích</span></article>
+          <article><strong id="temperature">—</strong><span>Nhiệt độ trung bình</span></article>
+          <article><strong id="rain">—</strong><span>Lượng mưa mỗi điểm</span></article>
+          <article><strong id="warnings">—</strong><span>Điểm có cảnh báo</span></article>
+        </div>
+        <div class="snapshot"><span>Phạm vi dữ liệu</span><strong id="range">—</strong></div>
+      </div>
+
+    </section>
+
+    <section id="overview" class="dashboard-section">
+      <h2>Bản đồ &amp; cảnh báo</h2>
+      <div class="overview-grid">
+        <article class="card">
+          <h3>Bản đồ điểm du lịch</h3>
+          <p>Màu đánh dấu thể hiện mức rủi ro trong ngày đã chọn. Điểm màu xám chưa có điểm xếp hạng.</p>
+          <div id="map" aria-label="Bản đồ điểm du lịch Việt Nam"></div>
+          <div class="legend"><span class="badge good">An toàn</span><span class="badge watch">Thận trọng</span><span class="badge danger">Rủi ro cao</span></div>
+        </article>
+        <article class="card"><h3>Cảnh báo trong ngày</h3>
+          <p>Thiên tai, mưa/gió, PM2.5, UV hoặc nhiệt độ theo quy tắc của đồ án.</p>
+          <ul id="alert-list" class="alert-list"></ul>
+          <details><summary>Chọn điểm đến từ danh sách</summary><div id="map-points" class="map-points"></div></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="dashboard-section" id="weather">
+      <h2>Phân tích thời tiết</h2>
+      <div class="card weather-card">
+        <div class="weather-controls">
+          <label>Tỉnh thành<select id="weather-province"></select></label>
+          <label>Điểm du lịch<select id="weather-point"></select></label>
+          <label>Độ phân giải<select id="granularity"><option value="hour">Theo giờ</option><option value="day">Theo ngày (7 ngày)</option></select></label>
+        </div>
+        <p id="weather-period"></p>
+        <p id="hour-load-status" role="status"></p><button type="button" id="hour-retry" hidden>Thử tải lại dữ liệu giờ</button>
+        <div class="legend"><span class="source meteo">Open-Meteo</span></div>
+        <div class="charts">
+          <article><h3>Nhiệt độ (°C)</h3><canvas id="weather-temp" role="img" aria-label="Biểu đồ nhiệt độ Open-Meteo"></canvas></article>
+          <article><h3>Lượng mưa (mm)</h3><canvas id="weather-rain" role="img" aria-label="Biểu đồ lượng mưa Open-Meteo"></canvas></article>
+        </div>
+        <details><summary>Xem bảng số liệu</summary><div class="table-scroll"><table id="weather-values"><thead><tr><th>Mốc thời gian</th><th>Open-Meteo °C</th><th>Open-Meteo mm</th></tr></thead><tbody></tbody></table></div></details>
+      </div>
+      <article class="card hour-card">
+        <h3>Cảnh báo trong 24 giờ</h3>
+        <p id="hour-period"></p>
+        <div id="hour-flags" class="table-scroll"></div>
+        <div class="hour-guide">
+          <p id="hour-guide-title"><strong>Cách đọc bảng</strong> · Mỗi cột là một giờ. Ba hàng được đánh giá riêng theo ngưỡng ở đầu mỗi hàng.</p>
+          <ul class="hour-key" aria-labelledby="hour-guide-title">
+            <li><strong><span aria-hidden="true">●</span> Có cảnh báo</strong> · Đã đạt điều kiện cảnh báo của hàng đó.</li>
+            <li><strong><span aria-hidden="true">·</span> Không có cảnh báo</strong> · Chưa đạt điều kiện cảnh báo của hàng đó.</li>
+            <li><strong><span aria-hidden="true">—</span> Thiếu dữ liệu</strong> · Chưa có bản ghi để đánh giá giờ đó.</li>
+          </ul>
+          <p>Ví dụ: nếu 14:00 chỉ có dấu ● ở hàng UV, thì UV đạt ngưỡng cảnh báo (≥ 8). Hai hàng còn lại được đánh giá theo ngưỡng riêng.</p>
+        </div>
+        <details><summary>Xem số liệu từng giờ và nguồn PM2.5</summary><div class="table-scroll">
+          <table id="hour-values"><thead><tr><th>Giờ</th><th>Nhiệt độ (°C)</th><th>Mưa (mm)</th><th>PM2.5 (µg/m³)</th><th>UV</th><th>Gió giật (km/h)</th><th>Nguồn PM2.5</th></tr></thead><tbody></tbody></table>
+        </div></details>
+      </article>
+    </section>
+
+    <section class="dashboard-section" id="disasters">
+      <h2>Theo dõi thiên tai</h2>
+      <article class="card"><div class="ranking-head">
+        <div><h3>Sự kiện GDACS</h3><p>Pipeline gắn cờ theo ngày và ngưỡng khoảng cách 400 km của đồ án.</p></div>
+        <label class="check"><input id="disaster-day" type="checkbox"> Chỉ ngày đã chọn</label>
+      </div><div id="event-list"></div></article>
+    </section>
+
+    <section class="dashboard-section" id="ranking">
+      <h2>Đề xuất du lịch</h2>
+      <div class="card">
+        <div class="ranking-head"><p id="ranking-date"></p><button id="download" type="button">Tải CSV</button></div>
+        <p id="empty" hidden>Không có điểm đến khớp bộ lọc.</p>
+        <div class="table-scroll"><table id="results"><thead><tr><th>Điểm đến</th><th>Hạng theo loại</th><th>Điểm / 100</th><th>Mức rủi ro</th><th>Lý do và cảnh báo</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <footer>Điểm và ngưỡng cảnh báo dựa trên quy tắc đồ án. PM2.5 chủ yếu đến từ Open-Meteo. Bảng GDACS phản ánh các sự kiện có trong bộ dữ liệu dự án.</footer>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-name"><form method="dialog"><button aria-label="Đóng chi tiết">Đóng</button></form><h2 id="detail-name"></h2><p id="detail-meta"></p><p id="detail-weather"></p><p id="detail-disaster"></p><p id="detail-reason"></p><p id="detail-action"></p><button type="button" id="detail-weather-link">Xem biểu đồ thời tiết</button></dialog>
+</body>
+</html>
